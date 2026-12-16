@@ -22,5 +22,5 @@ Os arquivos ficam em `/img` (`camila-sobre-700.webp` e `camila-sobre-1200.webp`)
 
 ## Pendências [CONFIRMAR]
 
-Procure por `[CONFIRMAR]` no `index.html`: número do CRM-SP e do RQE.
+Quando a cliente enviar CRM-SP e RQE, acrescente ao lado de "Médica neurologista" na seção Sobre e no rodapé.
 O nome "Elo" é provisório; ele aparece no cabeçalho, no menu, na abertura, no rodapé e no `og-image.jpg`.
