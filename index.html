@@ -208,12 +208,15 @@ section{position:relative}
 
 /* para quem */
 .quem .wrap{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(32px, 6vw, 110px)}
-.quem h2{position:sticky; top:120px; align-self:start}
+.quem-head{position:sticky; top:120px; align-self:start}
+.foto-cena{margin:0; overflow:hidden; border-radius:28px; background:var(--la)}
+.foto-cena img{display:block; width:100%; height:100%; object-fit:cover}
+.foto-maos{margin-top:clamp(28px, 3.4vw, 48px); aspect-ratio:5/4; max-width:480px}
 .quem-lista{list-style:none; margin:0; padding:0}
-.quem-lista li{border-top:1px solid var(--linha); padding:2rem 0 2.2rem; display:grid; grid-template-columns:3.2rem 1fr; gap:1rem}
+.quem-lista li{border-top:1px solid var(--linha); padding:1.6rem 0 1.7rem; align-items:baseline; display:grid; grid-template-columns:3.2rem 1fr; gap:1rem}
 .quem-lista li:last-child{border-bottom:1px solid var(--linha)}
 .quem-lista .n{font:italic 300 1.4rem/1.3 var(--serif); color:var(--tartaruga)}
-.quem-lista h3{margin-bottom:.4rem}
+.quem-lista h3{margin:0}
 .quem-lista p{margin:0; color:var(--texto-70); max-width:46ch}
 .paliativo{margin-top:3rem; padding:2.2rem 2.4rem; border-radius:28px; background:var(--la); position:relative; max-width:640px}
 .paliativo p{margin:0; font:300 clamp(1.35rem, 2vw, 1.65rem)/1.35 var(--serif)}
@@ -230,7 +233,7 @@ section{position:relative}
 .manifesto .wrap{padding-left:calc(var(--pad) + clamp(0px, 9vw, 150px))}
 
 /* atendimento (bento) */
-.atend-top{display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:2rem; align-items:end; margin-bottom:clamp(40px, 6vw, 80px)}
+.atend-top{display:grid; grid-template-columns:minmax(0,1fr); gap:2rem; align-items:end; margin-bottom:clamp(40px, 6vw, 80px)}
 .atend-top p{color:var(--texto-70); max-width:38ch; margin:0}
 .bento{display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); gap:16px}
 .card{border-radius:28px; padding:clamp(26px, 3vw, 40px); background:var(--papel); position:relative; overflow:hidden; min-height:260px; display:flex; flex-direction:column}
@@ -238,7 +241,7 @@ section{position:relative}
 .card p{margin:0; color:var(--texto-70); font-size:1.05rem}
 .card .quando{display:block; margin-top:1.4rem; padding-top:1rem; border-top:1px solid var(--linha); font:italic 400 1.1rem var(--serif); color:var(--tartaruga)}
 .card .ic{width:44px; height:44px; stroke:var(--ardosia); stroke-width:1.5; fill:none; stroke-linecap:round; stroke-linejoin:round; margin-bottom:1.5rem}
-.c-enf{grid-column:span 7; grid-row:span 2; background:var(--ardosia); color:var(--papel); min-height:560px}
+.c-enf{grid-column:span 7; grid-row:span 2; background:var(--ardosia); color:var(--papel); min-height:480px}
 .c-enf p{color:var(--papel-60); max-width:36ch}
 .c-enf h3{font-size:clamp(2rem, 3.3vw, 3rem); line-height:1.05; font-weight:300; max-width:13ch}
 .c-enf h3 em{color:#C99A78}
@@ -250,10 +253,10 @@ section{position:relative}
 .semana text{font:400 13px var(--sans); fill:rgba(245,242,236,.7)}
 .c-cons{grid-column:span 5}
 .c-tele{grid-column:span 5}
-.c-casa{grid-column:span 12; flex-direction:row; align-items:flex-end; justify-content:flex-start; gap:2rem; min-height:220px; background:var(--la)}
-.c-casa .quando{border-top:0; padding-top:0; margin-top:0}
-.c-casa > div{max-width:52ch}
+.c-casa{grid-column:span 12; display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); padding:0; min-height:340px}
+.c-casa .casa-txt{padding:clamp(26px, 3vw, 40px); display:flex; flex-direction:column; justify-content:flex-end; max-width:44ch}
 .c-casa h3{margin-top:0}
+.foto-casa{border-radius:0; height:100%}
 .atend-nota{margin-top:1.6rem; font-size:1rem; color:var(--texto-70)}
 
 /* como funciona */
@@ -340,7 +343,8 @@ section{position:relative}
 @media (max-width: 1020px){
   .nav a:not(.btn){display:none}
   .quem .wrap, .como .wrap, .sobre .wrap, .onde .wrap, .final .wrap{grid-template-columns:1fr}
-  .quem h2, .como-intro{position:static}
+  .quem-head, .como-intro{position:static}
+  .foto-maos{max-width:none; aspect-ratio:3/2}
   .c-enf{grid-column:span 12; grid-row:auto}
   .c-cons, .c-tele{grid-column:span 6}
   .retrato{max-width:420px; margin:8% auto 0; justify-self:center; order:-1}
@@ -363,7 +367,8 @@ section{position:relative}
   .c-cons, .c-tele{grid-column:span 12}
   .c-enf{min-height:520px}
   .semana{width:44%; right:-4%; top:14px}
-  .c-casa{flex-direction:column; align-items:flex-start}
+  .c-casa{grid-template-columns:1fr}
+  .foto-casa{order:-1; height:auto; aspect-ratio:3/2}
   .antes-grid{grid-template-columns:1fr}
   .manifesto .wrap{padding-left:var(--pad)}
   .passos{padding-left:44px}
@@ -425,7 +430,7 @@ section{position:relative}
     <div class="wrap">
       <div class="hero-txt">
         <h1 data-split data-split-now>Cuidado médico <span class="sub-fio"><em>inteiro</em><svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M2,20 C40,8 90,26 130,16 C160,9 185,12 198,18"/></svg></span> para quem convive com uma doença complexa.</h1>
-        <p class="hero-lead" data-reveal data-hero>Neurologia e cuidados paliativos no consultório, por vídeo ou na sua casa, com uma enfermeira acompanhando o paciente toda semana.</p>
+        <p class="hero-lead" data-reveal data-hero>Neurologia e cuidados paliativos no consultório, por vídeo ou em casa, com acompanhamento semanal de enfermagem.</p>
         <div class="hero-ctas" data-reveal data-hero>
           <a class="btn btn-primary js-wa" href="#">
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -444,33 +449,33 @@ section{position:relative}
   <!-- PARA QUEM -->
   <section class="sec quem bg-papel" id="para-quem" data-bg="papel">
     <div class="wrap">
-      <h2 data-split>Para quem precisa de alguém olhando o <em>quadro todo</em>.</h2>
+      <div class="quem-head">
+        <h2 data-split>Para quem precisa de alguém olhando o <em>quadro todo</em>.</h2>
+        <figure class="foto-cena foto-maos" data-foto>
+          <img src="img/maos-700.webp" srcset="img/maos-700.webp 700w, img/maos-1050.webp 1050w" sizes="(max-width: 1020px) 92vw, 36vw" width="1050" height="840" loading="lazy" decoding="async" alt="Uma mão jovem segurando com cuidado as mãos de uma pessoa idosa">
+        </figure>
+      </div>
       <div>
         <ul class="quem-lista">
           <li data-reveal>
             <span class="n">i.</span>
-            <div><h3>Doenças neurológicas crônicas e graves</h3>
-            <p>Sequelas de AVC, doenças neurodegenerativas e outros quadros que mudam a rotina de quem tem e de quem cuida.</p></div>
+            <div><h3>Doenças neurológicas crônicas e graves</h3></div>
           </li>
           <li data-reveal>
             <span class="n">ii.</span>
-            <div><h3>Doenças oncológicas</h3>
-            <p>Controle de sintomas e cuidado integral ao longo do tratamento, junto com a equipe que já acompanha o paciente.</p></div>
+            <div><h3>Doenças oncológicas</h3></div>
           </li>
           <li data-reveal>
             <span class="n">iii.</span>
-            <div><h3>Necessidades especiais de saúde</h3>
-            <p>Pacientes que dependem de cuidados contínuos e, muitas vezes, têm dificuldade para sair de casa.</p></div>
+            <div><h3>Necessidades especiais de saúde</h3></div>
           </li>
           <li data-reveal>
             <span class="n">iv.</span>
-            <div><h3>E a família que cuida</h3>
-            <p>Quem acompanha o paciente também precisa entender o que está acontecendo e saber o que fazer.</p></div>
+            <div><h3>E a família que cuida</h3></div>
           </li>
         </ul>
         <div class="paliativo" data-reveal>
-          <p>Cuidado paliativo <em>não é desistir</em>. É tratar a dor, a falta de ar, a angústia e organizar a vida com a doença, em qualquer fase.</p>
-          <small>Ele pode começar no diagnóstico e caminhar junto com os outros tratamentos.</small>
+          <p>Cuidado paliativo <em>não é desistir</em>. É aliviar sintomas e organizar a vida com a doença, em qualquer fase.</p>
         </div>
       </div>
     </div>
@@ -489,7 +494,6 @@ section{position:relative}
     <div class="wrap">
       <div class="atend-top">
         <h2 data-split>Três formas de ser atendido, <em>um</em> só acompanhamento.</h2>
-        <p data-reveal>O formato muda conforme o momento do paciente. O cuidado continua o mesmo, com a mesma médica e a mesma enfermeira.</p>
       </div>
       <div class="bento">
         <article class="card c-enf" data-reveal>
@@ -505,24 +509,26 @@ section{position:relative}
             <text x="150" y="156" text-anchor="middle">7 dias</text>
           </svg>
           <h3>Uma enfermeira <em>acompanhando</em> entre as consultas</h3>
-          <p>O monitoramento semanal mantém a médica informada sobre sintomas, medicações e rotina. Se algo muda, o plano de cuidado se ajusta sem esperar a próxima consulta.</p>
+          <p>Se algo muda, o plano se ajusta sem esperar a próxima consulta.</p>
         </article>
         <article class="card c-cons" data-reveal>
           <h3>No consultório</h3>
-          <p>Às sextas, na Rua Barata Ribeiro, 190, conj. 25, Bela Vista. Consulta presencial, sem pressa.</p>
+          <p>Sextas, na Bela Vista.</p>
         </article>
         <article class="card c-tele" data-reveal>
           <h3>Por vídeo</h3>
-          <p>Às segundas e quartas, à tarde. Teleconsulta para pacientes de qualquer cidade, com a família participando de onde estiver.</p>
+          <p>Segundas e quartas à tarde, de qualquer cidade.</p>
         </article>
         <article class="card c-casa" data-reveal>
-          <div>
+          <div class="casa-txt">
             <h3>Na sua casa</h3>
-            <p>Às sextas, visita domiciliar em São Paulo para quem tem dificuldade de se deslocar. A médica conhece o ambiente, a rotina e quem cuida, e o plano sai pensado para a vida real do paciente.</p>
+            <p>Sextas, em São Paulo, para quem tem dificuldade de sair de casa.</p>
           </div>
+          <figure class="foto-cena foto-casa" data-foto>
+            <img src="img/casa-800.webp" srcset="img/casa-800.webp 800w, img/casa-1500.webp 1500w" sizes="(max-width: 760px) 92vw, 50vw" width="1500" height="999" loading="lazy" decoding="async" alt="Luz da tarde atravessando a cortina de uma sala">
+          </figure>
         </article>
       </div>
-      <p class="atend-nota" data-reveal>Atendimento particular. Os horários são combinados pelo WhatsApp.</p>
     </div>
   </section>
 
@@ -531,19 +537,16 @@ section{position:relative}
     <div class="wrap">
       <div class="como-intro">
         <h2 data-split>Do primeiro contato ao <em>acompanhamento</em> de toda semana.</h2>
-        <p data-reveal>Um caminho simples, pensado para quem já está cansado de correr atrás de respostas.</p>
       </div>
       <ol class="passos">
         <li><span class="dot"></span><h3>Você manda uma mensagem</h3>
-          <p>Pelo WhatsApp, conta brevemente o caso. Juntos, definimos se o melhor é consultório, vídeo ou visita em casa.</p></li>
+          <p>Conte o caso pelo WhatsApp e escolhemos o formato.</p></li>
         <li><span class="dot"></span><h3>Primeira consulta, com tempo</h3>
-          <p>História completa, exames, medicações e, principalmente, o que mais importa para o paciente e para a família.</p></li>
+          <p>História, exames e o que mais importa para a família.</p></li>
         <li><span class="dot"></span><h3>Um plano de cuidado</h3>
-          <p>Como controlar os sintomas, como ajustar as medicações, quais os próximos passos e o que fazer se algo mudar.</p></li>
-        <li><span class="dot"></span><h3>Monitoramento semanal</h3>
-          <p>A enfermeira acompanha o paciente toda semana e mantém a médica a par de cada mudança.</p></li>
-        <li><span class="dot"></span><h3>Reavaliações</h3>
-          <p>O plano muda quando o paciente muda. As consultas de retorno acontecem no formato que fizer mais sentido.</p></li>
+          <p>Sintomas, medicações e o que fazer se algo mudar.</p></li>
+        <li><span class="dot"></span><h3>Acompanhamento semanal</h3>
+          <p>A enfermeira acompanha e o plano muda quando o paciente muda.</p></li>
       </ol>
     </div>
   </section>
@@ -553,16 +556,16 @@ section{position:relative}
     <div class="wrap">
       <div class="sobre-txt">
         <h2 data-split>Preparada para cuidar de <em>você</em>, não só da doença.</h2>
-        <p data-reveal>Quem convive com uma doença complexa precisa de alguém que junte as peças: sintomas, medicações, exames, a rotina da casa e as decisões da família. É isso que faço, com calma e explicando cada passo.</p>
+        <p data-reveal>Junto as peças: sintomas, medicações, exames, a rotina da casa e as decisões da família.</p>
         <div class="anos" data-reveal>
           <b class="num" data-anos>19</b>
           <span>anos cuidando de pacientes, desde 2007</span>
         </div>
         <ul class="formacao" data-reveal>
-          <li><b>Entender o que está acontecendo.</b> A neurologia, com formação em neurovascular, permite explicar o quadro em palavras simples para o paciente e a família.</li>
-          <li><b>Aliviar o que mais incomoda.</b> A especialização em cuidados paliativos é voltada para tratar dor, falta de ar, angústia e apoiar as decisões difíceis.</li>
-          <li><b>Decidir com base no que a ciência mostra.</b> O mestrado em genética e a pós em pesquisa clínica ajudam a separar o que funciona do que é promessa.</li>
-          <li><b>Organizar o cuidado.</b> A formação em gestão de saúde ajuda a coordenar exames, medicações e a equipe, para a família não carregar isso sozinha.</li>
+          <li><b>Entender o que está acontecendo</b>Neurologia, com formação em neurovascular</li>
+          <li><b>Aliviar o que mais incomoda</b>Especialização em cuidados paliativos</li>
+          <li><b>Decidir com base na ciência</b>Mestrado em genética e pós em pesquisa clínica</li>
+          <li><b>Organizar o cuidado</b>MBA em gestão de saúde</li>
         </ul>
         <p class="registro" data-reveal>Dra. Camila Galvão · Médica neurologista</p>
       </div>
@@ -583,17 +586,17 @@ section{position:relative}
         <div data-reveal>
           <span class="num">1</span>
           <h3>Exames anteriores</h3>
-          <p>Laudos, imagens e resultados recentes. Mesmo os antigos ajudam a contar a história.</p>
+          <p>Laudos e resultados, mesmo os antigos.</p>
         </div>
         <div data-reveal>
           <span class="num">2</span>
           <h3>Receitas em uso</h3>
-          <p>As receitas das medicações de uso contínuo, com as doses que o paciente toma hoje.</p>
+          <p>Com as doses que o paciente toma hoje.</p>
         </div>
         <div data-reveal>
           <span class="num">3</span>
           <h3>Um familiar, se possível</h3>
-          <p>Quem acompanha o dia a dia costuma ter dúvidas importantes e informações que fazem diferença.</p>
+          <p>Quem acompanha o dia a dia ajuda muito.</p>
         </div>
       </div>
     </div>
@@ -624,7 +627,7 @@ section{position:relative}
     <div class="wrap">
       <div>
         <h2 data-split>Me conte o caso e encontramos juntos o <em>cuidado</em> certo.</h2>
-        <p data-reveal>Uma mensagem pelo WhatsApp basta para começar. Eu respondo e combinamos a melhor forma de atendimento para o paciente e para a família.</p>
+        <p data-reveal>Uma mensagem pelo WhatsApp basta para começar.</p>
         <a class="btn btn-light js-wa" href="#" data-reveal>
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           Agendar pelo WhatsApp
@@ -780,6 +783,12 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('[data-reveal]:not([data-hero])').forEach(function (el) {
       gsap.to(el, { opacity: 1, y: 0, duration: 1.2, ease: EASE,
         scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
+    });
+
+    // Fotos: entram com uma leve aproximação
+    document.querySelectorAll('[data-foto] img').forEach(function (img) {
+      gsap.fromTo(img, { scale: 1.08 }, { scale: 1, ease: 'none',
+        scrollTrigger: { trigger: img.parentNode, start: 'top bottom', end: 'bottom 40%', scrub: true } });
     });
 
     // Manifesto: cada palavra ganha cor com a rolagem

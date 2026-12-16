@@ -24,3 +24,8 @@ Os arquivos ficam em `/img` (`camila-sobre-700.webp` e `camila-sobre-1200.webp`)
 
 Quando a cliente enviar CRM-SP e RQE, acrescente ao lado de "Médica neurologista" na seção Sobre e no rodapé.
 O nome "Elo" é provisório; ele aparece no cabeçalho, no menu, na abertura, no rodapé e no `og-image.jpg`.
+
+## Imagens de banco
+Duas fotos da Unsplash (licença Unsplash, uso comercial livre, sem atribuição obrigatória), tratadas nas cores do site:
+- `img/maos-*.webp`: unsplash.com, photo-1773234005378-ceebf3c877b9
+- `img/casa-*.webp`: unsplash.com, photo-1598414381594-18d86505f5d5
