@@ -1,0 +1,26 @@
+# Site da Dra. Camila Galvão (Elo, cuidado integral)
+
+Site estático, sem etapa de build. HTML, CSS e JS ficam em `index.html`; GSAP 3.12.7, ScrollTrigger e Lenis 1.3.4 são servidos de `/vendor`.
+
+## Rodar localmente
+
+```bash
+python3 -m http.server 8080
+# abra http://localhost:8080
+```
+
+(Use um servidor local: os caminhos começam com `/`, então abrir o arquivo direto no navegador não carrega as imagens.)
+
+## Publicar
+
+Cada push na branch `main` publica sozinho na Vercel.
+Configuração do projeto na Vercel: Framework Preset **Other**, Build Command vazio, Output Directory `./`.
+
+## Trocar a foto
+
+Os arquivos ficam em `/img` (`camila-sobre-700.webp` e `camila-sobre-1200.webp`). Para trocar, gere as duas larguras em WebP com fundo transparente e mantenha os nomes.
+
+## Pendências [CONFIRMAR]
+
+Procure por `[CONFIRMAR]` no `index.html`: número do CRM-SP e do RQE.
+O nome "Elo" é provisório; ele aparece no cabeçalho, no menu, na abertura, no rodapé e no `og-image.jpg`.

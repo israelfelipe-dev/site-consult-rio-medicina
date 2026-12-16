@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Camila Galvão | Neurologia e cuidados paliativos em São Paulo</title>
+<meta name="description" content="Cuidado médico integral para pessoas com doenças neurológicas e oncológicas graves. Consultório na Bela Vista, teleconsulta e visita domiciliar em São Paulo, com acompanhamento semanal de enfermagem.">
+<link rel="canonical" href="https://site-consult-rio-medicina.vercel.app/">
+<meta name="theme-color" content="#F5F2EC">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dra. Camila Galvão | Neurologia e cuidados paliativos em São Paulo">
+<meta property="og:description" content="Cuidado integral no consultório, por vídeo ou na sua casa, com uma enfermeira acompanhando toda semana.">
+<meta property="og:url" content="https://site-consult-rio-medicina.vercel.app/">
+<meta property="og:image" content="https://site-consult-rio-medicina.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dra. Camila Galvão | Neurologia e cuidados paliativos em São Paulo">
+<meta name="twitter:description" content="Cuidado integral no consultório, por vídeo ou na sua casa, com uma enfermeira acompanhando toda semana.">
+<meta name="twitter:image" content="https://site-consult-rio-medicina.vercel.app/og-image.jpg">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+
+<script>
+  (function () {
+    var h = document.documentElement;
+    var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    h.classList.add(rm ? 'rm' : 'motion');
+    if (!rm) {
+      // Tempo-limite de segurança: se o JS principal não rodar, tudo aparece.
+      setTimeout(function () { if (!window.__siteReady) h.classList.add('fallback'); }, 3500);
+    }
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Dra. Camila Galvão",
+  "description": "Neurologia e cuidados paliativos para pessoas com doenças neurológicas e oncológicas graves. Consultório, teleconsulta e visita domiciliar.",
+  "medicalSpecialty": ["Neurologic", "PalliativeCare"],
+  "url": "https://site-consult-rio-medicina.vercel.app/",
+  "image": "https://site-consult-rio-medicina.vercel.app/og-image.jpg",
+  "telephone": "+55-11-97566-6362",
+  "priceRange": "Particular",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Barata Ribeiro, 190, conj. 25",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "addressCountry": "BR",
+    "postalCode": ""
+  },
+  "areaServed": { "@type": "City", "name": "São Paulo" },
+  "availableService": [
+    { "@type": "MedicalProcedure", "name": "Consulta presencial no consultório" },
+    { "@type": "MedicalProcedure", "name": "Teleconsulta" },
+    { "@type": "MedicalProcedure", "name": "Visita domiciliar" }
+  ],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday"], "description": "Teleconsulta à tarde" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "description": "Consultório e visita domiciliar" }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --ardosia:#2E4642;
+  --papel:#F5F2EC;
+  --la:#E6E2DC;
+  --tartaruga:#8C4F2B;
+  --texto:#22211F;
+  --tinta:#1B2826;
+  --papel-60:rgba(245,242,236,.62);
+  --texto-70:rgba(34,33,31,.72);
+  --linha:rgba(34,33,31,.14);
+
+  --serif:"Newsreader", "Iowan Old Style", Georgia, serif;
+  --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --ease:cubic-bezier(.16,1,.3,1);
+  --d1:.6s; --d2:.9s; --d3:1.2s;
+
+  --pad:clamp(20px, 5vw, 72px);
+  --max:1320px;
+  --h1:clamp(2.6rem, 6.2vw, 5.6rem);
+  --h2:clamp(2.2rem, 4.6vw, 4.1rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html.lenis, html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-stopped{overflow:hidden}
+body{
+  margin:0; background:var(--papel); color:var(--texto);
+  font-family:var(--sans); font-size:1.125rem; line-height:1.6;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  overflow-x:hidden; overflow-x:clip;
+}
+html{overflow-x:clip}
+img{max-width:100%; display:block; height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif); font-weight:300; margin:0; letter-spacing:-.015em; font-optical-sizing:auto}
+h1{font-size:var(--h1); line-height:1.02}
+h2{font-size:var(--h2); line-height:1.04}
+h3{font-size:clamp(1.5rem, 2.2vw, 1.9rem); line-height:1.15; font-weight:400}
+h1 em, h2 em, h3 em{font-style:italic; color:var(--tartaruga); font-weight:300}
+p{margin:0 0 1em}
+.wrap{max-width:var(--max); margin:0 auto; padding:0 var(--pad); position:relative}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+.skip{position:absolute; left:12px; top:-60px; z-index:200; background:var(--ardosia); color:var(--papel); padding:12px 18px; border-radius:999px}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--tartaruga); outline-offset:3px; border-radius:4px}
+
+/* grão */
+.grain{position:fixed; inset:0; pointer-events:none; z-index:90; opacity:.07; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+
+/* botões */
+.btn{display:inline-flex; align-items:center; gap:.7em; min-height:52px; padding:0 1.6em; border-radius:999px;
+  font:500 1rem/1 var(--sans); text-decoration:none; letter-spacing:.005em; border:1px solid transparent;
+  transition:background-color var(--d1) var(--ease), color var(--d1) var(--ease), border-color var(--d1) var(--ease);
+  will-change:transform}
+.btn svg{width:20px; height:20px; flex:none}
+.btn-primary{background:var(--ardosia); color:var(--papel)}
+.btn-primary:hover{background:var(--tinta)}
+.btn-ghost{color:var(--texto); border-color:var(--linha)}
+.btn-ghost:hover{border-color:var(--texto)}
+.btn-light{background:var(--papel); color:var(--tinta)}
+.btn-light:hover{background:var(--la)}
+.link-line{text-decoration:none; background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat; padding-bottom:2px;
+  transition:background-size var(--d1) var(--ease)}
+.link-line:hover{background-size:0 1px; background-position:100% 100%}
+
+/* cabeçalho */
+.top{position:fixed; inset:0 0 auto; z-index:60; transition:background-color var(--d1) var(--ease), box-shadow var(--d1) var(--ease)}
+.top.is-solid{background:rgba(245,242,236,.9); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 var(--linha)}
+.top .wrap{display:flex; align-items:center; justify-content:space-between; height:76px}
+.marca{display:flex; align-items:baseline; gap:.55em; text-decoration:none; color:var(--texto)}
+.marca b{font:italic 300 2rem/1 var(--serif); color:var(--ardosia)}
+.marca span{font-size:.8rem; letter-spacing:.02em; color:var(--texto-70)}
+.nav{display:flex; align-items:center; gap:2rem}
+.nav a:not(.btn){font-size:.95rem; text-decoration:none; color:var(--texto-70); transition:color var(--d1) var(--ease)}
+.nav a:not(.btn):hover{color:var(--texto)}
+.nav .btn{min-height:44px; padding:0 1.2em; font-size:.92rem}
+.menu-btn{display:none; width:48px; height:48px; border:0; border-radius:50%; background:transparent; cursor:pointer; position:relative; z-index:71}
+.menu-btn i{position:absolute; left:13px; right:13px; height:1.5px; background:var(--texto); transition:transform var(--d1) var(--ease), background-color var(--d1)}
+.menu-btn i:first-child{top:20px} .menu-btn i:last-child{top:27px}
+.menu-open .menu-btn i{background:var(--papel)}
+.menu-open .menu-btn i:first-child{transform:translateY(3.5px) rotate(45deg)}
+.menu-open .menu-btn i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.menu{position:fixed; inset:0; z-index:55; background:var(--tinta); color:var(--papel); display:flex; flex-direction:column; justify-content:center;
+  padding:0 var(--pad); clip-path:circle(0 at var(--mx, 90%) var(--my, 38px)); visibility:hidden;
+  transition:clip-path var(--d3) var(--ease), visibility 0s linear var(--d3)}
+.menu-open .menu{clip-path:circle(150% at var(--mx, 90%) var(--my, 38px)); visibility:visible; transition:clip-path var(--d3) var(--ease), visibility 0s}
+.menu a{font:300 2.4rem/1.25 var(--serif); text-decoration:none; padding:.2em 0; display:block}
+.menu a em{color:#C99A78}
+.menu a.btn{margin-top:2rem; font:500 1rem/1 var(--sans); padding:0 1.6em; display:inline-flex; align-items:center; align-self:flex-start}
+.menu-open .top{background:transparent; box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none}
+.menu-open .marca b, .menu-open .marca span{color:var(--papel)}
+
+/* abertura */
+.intro{display:none}
+.motion .intro{display:flex; position:fixed; inset:0; z-index:100; background:var(--papel); align-items:center; justify-content:center; pointer-events:none}
+.fallback .intro{display:none !important}
+.intro svg{width:min(92vw, 760px); height:auto; overflow:visible}
+.intro path{fill:none; stroke:var(--tartaruga); stroke-width:1.4; stroke-linecap:round}
+.intro .intro-nome{font:italic 300 64px var(--serif); fill:var(--ardosia); opacity:0}
+.intro .intro-sub{font:400 15px var(--sans); fill:var(--texto); opacity:0; letter-spacing:.04em}
+
+/* fio contínuo da página */
+.fio{position:absolute; left:0; top:0; width:100%; pointer-events:none; z-index:0; overflow:visible; display:none}
+.motion .fio{display:block}
+.fio path{fill:none; stroke:var(--tartaruga); stroke-width:1.3; stroke-linecap:round; opacity:.75}
+.fio-pt{position:absolute; width:2px; height:2px; pointer-events:none}
+.g-r{right:calc(var(--pad) * .45)}
+.pt-retrato{right:-7%; top:40%}
+@media (max-width:760px){ .g-r{right:auto; left:8px} .pt-retrato{right:auto; left:calc(-1 * (100vw - 100%) / 2 + 8px)} .pt-hero{display:none} }
+
+main{position:relative; z-index:1}
+section{position:relative}
+.sec{padding:clamp(96px, 13vw, 180px) 0}
+.bg-papel{background:var(--papel)} .bg-la{background:var(--la)} .bg-tinta{background:var(--tinta)}
+.js-bg .sec:not(.is-ink), .js-bg .hero{background:transparent}
+.is-ink{margin-top:-1px}
+.is-ink{color:var(--papel)}
+.is-ink h2 em{color:#C99A78}
+
+/* revelações */
+.motion [data-reveal]{opacity:0; transform:translateY(28px)}
+.motion [data-split]{visibility:hidden}
+.fallback [data-reveal]{opacity:1 !important; transform:none !important}
+.fallback [data-split]{visibility:visible !important}
+.w{display:inline-block; overflow:hidden; vertical-align:top; padding-bottom:.08em; margin-bottom:-.08em}
+.wi{display:inline-block; will-change:transform}
+
+/* hero */
+.hero{min-height:100svh; display:flex; align-items:center; padding:120px 0 80px}
+.hero .wrap{display:grid; grid-template-columns:minmax(0, 58fr) minmax(0, 42fr); gap:clamp(24px, 4vw, 64px); align-items:center; width:100%}
+.hero h1{max-width:12.5ch}
+.hero h1 .sub-fio{position:relative; display:inline-block}
+.hero h1 .sub-fio svg{position:absolute; left:-2%; bottom:-.02em; width:104%; height:.32em; overflow:visible}
+.hero h1 .sub-fio path{fill:none; stroke:var(--tartaruga); stroke-width:2; stroke-linecap:round}
+.hero-lead{max-width:34ch; margin:2rem 0 2.4rem; font-size:clamp(1.125rem, 1.4vw, 1.3rem); color:var(--texto-70)}
+.hero-ctas{display:flex; flex-wrap:wrap; gap:12px}
+.hero-mapa{position:relative; aspect-ratio:1/1.04; width:100%; max-width:520px; justify-self:end}
+.hero-mapa svg{position:absolute; inset:0; width:100%; height:100%; overflow:visible}
+.hero-mapa .laco{fill:none; stroke:var(--tartaruga); stroke-width:1.4; stroke-linecap:round}
+.hero-mapa .no{fill:var(--papel); stroke:var(--ardosia); stroke-width:1.4}
+.hero-mapa .no-c{fill:var(--ardosia)}
+.rotulo{position:absolute; font-size:.95rem; line-height:1.35; max-width:13em}
+.rotulo b{display:block; font:italic 400 1.5rem/1.1 var(--serif); color:var(--ardosia); margin-bottom:.15em}
+.rotulo span{color:var(--texto-70)}
+.r1{left:24%; width:44%; top:10%; text-align:right} .r2{left:11%; top:45%} .r3{left:24%; width:44%; top:79%; text-align:right}
+.hero-centro{position:absolute; left:63%; top:50%; translate:-50% -50%; text-align:center; font-size:.9rem; color:var(--texto-70); width:11em; line-height:1.4}
+.hero-centro b{display:block; font:italic 300 2.1rem/1 var(--serif); color:var(--tartaruga); margin-bottom:.2em}
+
+/* para quem */
+.quem .wrap{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(32px, 6vw, 110px)}
+.quem h2{position:sticky; top:120px; align-self:start}
+.quem-lista{list-style:none; margin:0; padding:0}
+.quem-lista li{border-top:1px solid var(--linha); padding:2rem 0 2.2rem; display:grid; grid-template-columns:3.2rem 1fr; gap:1rem}
+.quem-lista li:last-child{border-bottom:1px solid var(--linha)}
+.quem-lista .n{font:italic 300 1.4rem/1.3 var(--serif); color:var(--tartaruga)}
+.quem-lista h3{margin-bottom:.4rem}
+.quem-lista p{margin:0; color:var(--texto-70); max-width:46ch}
+.paliativo{margin-top:3rem; padding:2.2rem 2.4rem; border-radius:28px; background:var(--la); position:relative; max-width:640px}
+.paliativo p{margin:0; font:300 clamp(1.35rem, 2vw, 1.65rem)/1.35 var(--serif)}
+.paliativo p em{color:var(--tartaruga)}
+.paliativo small{display:block; margin-top:1rem; font-size:1rem; color:var(--texto-70)}
+
+/* manifesto */
+.manifesto{padding:clamp(120px, 16vw, 220px) 0}
+.manifesto blockquote{margin:0; max-width:22ch; font:300 clamp(2.1rem, 4.8vw, 4.3rem)/1.12 var(--serif); letter-spacing:-.015em}
+.manifesto blockquote .mw{opacity:.18; transition:none}
+.rm .manifesto blockquote .mw, .fallback .manifesto blockquote .mw{opacity:1}
+.manifesto blockquote em{font-style:italic; color:#C99A78}
+.manifesto cite{display:block; margin-top:2.6rem; font:400 1rem var(--sans); font-style:normal; color:var(--papel-60)}
+.manifesto .wrap{padding-left:calc(var(--pad) + clamp(0px, 9vw, 150px))}
+
+/* atendimento (bento) */
+.atend-top{display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:2rem; align-items:end; margin-bottom:clamp(40px, 6vw, 80px)}
+.atend-top p{color:var(--texto-70); max-width:38ch; margin:0}
+.bento{display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); gap:16px}
+.card{border-radius:28px; padding:clamp(26px, 3vw, 40px); background:var(--papel); position:relative; overflow:hidden; min-height:260px; display:flex; flex-direction:column}
+.card h3{margin:auto 0 .6rem}
+.card p{margin:0; color:var(--texto-70); font-size:1.05rem}
+.card .quando{display:inline-flex; align-items:center; gap:.5em; font-size:.92rem; color:var(--texto); border:1px solid var(--linha); border-radius:999px; padding:.35em .9em; align-self:flex-start}
+.card .quando i{width:6px; height:6px; border-radius:50%; background:var(--tartaruga)}
+.card .ic{width:44px; height:44px; stroke:var(--ardosia); stroke-width:1.5; fill:none; stroke-linecap:round; stroke-linejoin:round; margin-bottom:1.5rem}
+.c-enf{grid-column:span 7; grid-row:span 2; background:var(--ardosia); color:var(--papel); min-height:560px}
+.c-enf p{color:var(--papel-60); max-width:36ch}
+.c-enf h3{font-size:clamp(2rem, 3.3vw, 3rem); line-height:1.05; font-weight:300; max-width:13ch}
+.c-enf h3 em{color:#C99A78}
+.c-enf .quando{color:var(--papel); border-color:rgba(245,242,236,.25)}
+.c-enf .quando i{background:#C99A78}
+.semana{position:absolute; right:clamp(-40px,-2vw,0px); top:clamp(20px, 4vw, 48px); width:min(58%, 360px); aspect-ratio:1; overflow:visible}
+.semana circle.anel{fill:none; stroke:rgba(245,242,236,.35); stroke-width:1.3}
+.semana circle.dia{fill:var(--ardosia); stroke:rgba(245,242,236,.7); stroke-width:1.3}
+.semana circle.dia.on{fill:#C99A78; stroke:#C99A78}
+.semana text{font:400 13px var(--sans); fill:rgba(245,242,236,.7)}
+.c-cons{grid-column:span 5}
+.c-tele{grid-column:span 5}
+.c-casa{grid-column:span 12; flex-direction:row; align-items:flex-end; justify-content:space-between; gap:2rem; min-height:220px; background:var(--la)}
+.c-casa > div{max-width:52ch}
+.c-casa h3{margin-top:0}
+.atend-nota{margin-top:1.6rem; font-size:1rem; color:var(--texto-70)}
+
+/* como funciona */
+.como .wrap{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(32px, 6vw, 110px)}
+.como-intro{position:sticky; top:120px; align-self:start}
+.como-intro p{color:var(--texto-70); max-width:34ch; margin-top:1.6rem}
+.passos{list-style:none; margin:0; padding:0 0 0 64px; position:relative}
+.passos li{position:relative; padding:0 0 clamp(56px, 7vw, 96px)}
+.passos li:last-child{padding-bottom:0}
+.passos .dot{position:absolute; left:-64px; top:.35rem; width:22px; height:22px; border-radius:50%; border:1.3px solid var(--tartaruga); background:var(--la);
+  transform:translateX(-50%); margin-left:0; transition:background-color var(--d2) var(--ease), transform var(--d2) var(--ease)}
+.passos li.on .dot{background:var(--tartaruga); transform:translateX(-50%) scale(1.15)}
+.passos .fio-pt{left:-64px; top:.35rem; transform:translate(-50%, 10px)}
+.passos .k{font:italic 300 1.1rem var(--serif); color:var(--tartaruga); display:block; margin-bottom:.3rem}
+.passos h3{margin-bottom:.6rem}
+.passos p{color:var(--texto-70); max-width:44ch; margin:0}
+.rm .passos::before, .fallback .passos::before{content:""; position:absolute; left:0; top:.9rem; bottom:.5rem; width:1.3px; background:var(--tartaruga); opacity:.6}
+
+/* sobre */
+.sobre .wrap{display:grid; grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:clamp(40px, 7vw, 120px); align-items:center}
+.retrato{position:relative; width:100%; max-width:480px; aspect-ratio:700/1003; margin-top:8%}
+.retrato{justify-self:end}
+.arco{position:absolute; left:0; right:0; top:22%; bottom:0; border-radius:999px 999px 0 0; background:var(--ardosia)}
+.arco-fio{position:absolute; left:-4%; top:19%; width:108%; height:84%; overflow:visible}
+.arco-fio path{fill:none; stroke:var(--tartaruga); stroke-width:1.3; stroke-linecap:round}
+.foto{position:absolute; inset:0}
+.foto img{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; object-position:bottom}
+.chao{position:absolute; left:12%; right:12%; bottom:-22px; height:44px; background:radial-gradient(50% 50% at 50% 50%, rgba(27,40,38,.22), rgba(27,40,38,0)); filter:blur(4px)}
+.sobre-txt h2{margin-bottom:2rem}
+.sobre-txt > p{color:var(--texto-70); max-width:48ch}
+.anos{display:flex; align-items:baseline; gap:.8rem; margin:2.4rem 0 2rem; padding:1.4rem 0; border-top:1px solid var(--linha); border-bottom:1px solid var(--linha)}
+.anos .num{font:300 clamp(3.6rem, 7vw, 6rem)/.9 var(--serif); color:var(--ardosia); font-variant-numeric:tabular-nums}
+.anos span{color:var(--texto-70); max-width:16ch; line-height:1.35; font-size:1rem}
+.formacao{list-style:none; margin:0 0 2rem; padding:0}
+.formacao li{padding:.55rem 0 .55rem 1.6rem; position:relative}
+.formacao li::before{content:""; position:absolute; left:0; top:1.12em; width:.9rem; height:1px; background:var(--tartaruga)}
+.registro{font-size:.95rem; color:var(--texto-70)}
+
+/* antes da consulta */
+.antes h2{max-width:16ch; margin-bottom:clamp(40px, 6vw, 72px)}
+.antes-grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:clamp(24px, 4vw, 64px)}
+.antes-grid div{border-top:1px solid var(--linha); padding-top:1.6rem}
+.antes-grid .ic{width:40px; height:40px; stroke:var(--tartaruga); stroke-width:1.5; fill:none; stroke-linecap:round; stroke-linejoin:round; margin-bottom:1.2rem}
+.antes-grid h3{margin-bottom:.5rem}
+.antes-grid p{color:var(--texto-70); margin:0}
+
+/* onde e quando */
+.onde .wrap{display:grid; grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:clamp(40px, 6vw, 100px); align-items:start}
+.endereco{font:300 clamp(1.6rem, 2.6vw, 2.2rem)/1.25 var(--serif); margin:2rem 0 1.4rem}
+.agenda{width:100%; border-collapse:collapse; font-size:1.05rem}
+.agenda th, .agenda td{text-align:left; padding:1.15rem 0; border-bottom:1px solid var(--linha); vertical-align:top}
+.agenda th{font:italic 400 1.35rem var(--serif); color:var(--ardosia); width:42%}
+.agenda td{color:var(--texto-70)}
+.agenda tr:first-child th, .agenda tr:first-child td{border-top:1px solid var(--linha)}
+.onde-nota{margin-top:1.4rem; font-size:1rem; color:var(--texto-70)}
+
+/* chamada final */
+.final{padding:clamp(130px, 17vw, 240px) 0}
+.final .wrap{display:grid; grid-template-columns:minmax(0,7fr) minmax(0,4fr); gap:2rem; align-items:end}
+.final h2{max-width:14ch}
+.final p{color:var(--papel-60); max-width:36ch; margin:1.8rem 0 2.4rem}
+.fecho{width:100%; max-width:300px; justify-self:center; align-self:center; overflow:visible}
+.fecho path{fill:none; stroke:#C99A78; stroke-width:1.4; stroke-linecap:round}
+.fecho circle{fill:#C99A78}
+
+/* rodapé */
+.rodape{background:var(--tinta); color:var(--papel-60); font-size:.95rem; padding:0 0 110px; position:relative; z-index:1}
+.rodape .wrap{display:grid; grid-template-columns:2fr 1fr 1fr; gap:2rem; border-top:1px solid rgba(245,242,236,.14); padding-top:48px}
+.rodape b{font:italic 300 1.8rem/1 var(--serif); color:var(--papel); display:block; margin-bottom:.6rem}
+.rodape p{margin:0 0 .4rem}
+.rodape a{color:var(--papel); text-decoration:none}
+.rodape a:hover{text-decoration:underline}
+.rodape small{display:block; margin-top:2rem; grid-column:1/-1; font-size:.85rem; color:rgba(245,242,236,.45)}
+
+/* WhatsApp fixo */
+.wa{position:fixed; right:20px; bottom:20px; z-index:80; width:60px; height:60px; border-radius:50%; background:var(--ardosia); color:var(--papel);
+  display:grid; place-items:center; box-shadow:0 10px 30px -10px rgba(27,40,38,.55); transition:transform var(--d1) var(--ease), background-color var(--d1)}
+.wa:hover{transform:scale(1.06); background:var(--tinta)}
+.wa svg{width:28px; height:28px}
+
+/* cursor */
+.cursor{position:fixed; left:0; top:0; width:10px; height:10px; margin:-5px 0 0 -5px; border-radius:50%; background:var(--tartaruga); pointer-events:none; z-index:120;
+  opacity:0; transition:width var(--d1) var(--ease), height var(--d1) var(--ease), margin var(--d1) var(--ease), opacity var(--d1), background-color var(--d1)}
+.cursor.on{opacity:.85}
+.cursor.big{width:46px; height:46px; margin:-23px 0 0 -23px; background:rgba(140,79,43,.16)}
+@media (hover:hover) and (pointer:fine){ .has-cursor, .has-cursor a, .has-cursor button{cursor:none} }
+
+/* responsivo */
+@media (max-width: 1020px){
+  .nav a:not(.btn){display:none}
+  .quem .wrap, .como .wrap, .sobre .wrap, .onde .wrap, .final .wrap{grid-template-columns:1fr}
+  .quem h2, .como-intro{position:static}
+  .c-enf{grid-column:span 12; grid-row:auto}
+  .c-cons, .c-tele{grid-column:span 6}
+  .retrato{max-width:420px; margin:8% auto 0; justify-self:center; order:-1}
+}
+@media (max-width: 760px){
+  body{font-size:1.0625rem}
+  .nav .btn{display:none}
+  .menu-btn{display:block}
+  .top .wrap{height:66px}
+  .hero{padding:96px 0 64px; min-height:auto}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-mapa{order:-1; max-width:330px; justify-self:center; margin:0 auto 8px}
+  .rotulo{display:none}
+  .hero-mapa{max-width:250px}
+  .hero-mapa .no, .hero-mapa .no-c{display:none}
+  .hero-centro{width:10em; left:50%; font-size:.8rem}
+  .hero-centro b{font-size:1.45rem !important}
+  .fecho{max-width:200px; justify-self:end; margin-top:1rem}
+  .hero-centro b{font-size:1.6rem}
+  .hero-ctas .btn{width:100%; justify-content:center}
+  .atend-top{grid-template-columns:1fr}
+  .c-cons, .c-tele{grid-column:span 12}
+  .c-enf{min-height:520px}
+  .semana{width:62%; right:-6%; top:20px}
+  .c-casa{flex-direction:column; align-items:flex-start}
+  .antes-grid{grid-template-columns:1fr}
+  .manifesto .wrap{padding-left:var(--pad)}
+  .passos{padding-left:44px}
+  .passos .dot, .passos .fio-pt{left:-44px}
+  .rodape .wrap{grid-template-columns:1fr}
+  .wa{width:54px; height:54px; right:14px; bottom:14px; transition:transform var(--d2) var(--ease)}
+  .wa.is-hidden{transform:translateY(90px)}
+  .paliativo{padding:1.8rem 1.6rem}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important; transition:none !important; scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+
+<!-- Abertura: o fio se desenha, faz o laço do nome e segue para a hero -->
+<div class="intro" aria-hidden="true">
+  <svg viewBox="0 0 760 300">
+    <path class="intro-fio" d="M-60,170 C80,170 160,170 250,170 C330,170 360,150 380,110 C398,72 450,62 470,100 C492,142 440,190 390,180 C330,168 340,96 400,90 C470,84 520,170 600,170 C680,170 760,170 820,170"/>
+    <text class="intro-nome" x="380" y="270" text-anchor="middle">Elo</text>
+    <text class="intro-sub" x="380" y="298" text-anchor="middle">cuidado integral</text>
+  </svg>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Elo, cuidado integral. Ir para o início">
+      <b>Elo</b><span>cuidado integral · Dra. Camila Galvão</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#para-quem">Para quem</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#onde">Onde</a>
+      <a class="btn btn-primary js-wa" href="#" data-magnet>Agendar</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menu">
+  <a href="#para-quem">Para <em>quem</em></a>
+  <a href="#atendimento">Atendimento</a>
+  <a href="#como-funciona">Como funciona</a>
+  <a href="#sobre">Sobre a médica</a>
+  <a href="#onde">Onde e quando</a>
+  <a class="btn btn-light js-wa" href="#">Agendar pelo WhatsApp</a>
+</nav>
+
+<svg class="fio" aria-hidden="true"><path/></svg>
+
+<main id="conteudo">
+
+  <!-- HERO -->
+  <section class="hero bg-papel" id="inicio" data-bg="papel">
+    <div class="wrap">
+      <div class="hero-txt">
+        <h1 data-split data-split-now>Cuidado médico <span class="sub-fio"><em>inteiro</em><svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M2,20 C40,8 90,26 130,16 C160,9 185,12 198,18"/></svg></span> para quem vive com uma doença grave.</h1>
+        <p class="hero-lead" data-reveal data-hero>Neurologia e cuidados paliativos no consultório, por vídeo ou na sua casa, com uma enfermeira acompanhando o paciente toda semana.</p>
+        <div class="hero-ctas" data-reveal data-hero>
+          <a class="btn btn-primary js-wa" href="#" data-magnet>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Agendar pelo WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
+        </div>
+      </div>
+
+      <div class="hero-mapa" aria-label="Três formas de atendimento ligadas pelo acompanhamento semanal">
+        <svg viewBox="0 0 500 520" aria-hidden="true">
+          <path class="laco" d="M250,40 C380,40 470,140 466,262 C462,388 368,476 250,476 C128,476 34,384 34,258 C34,134 124,40 250,40 Z"/>
+          <path class="laco laco-in" d="M250,476 C250,500 250,520 250,560" />
+          <circle class="no" cx="358" cy="69" r="9"/><circle class="no-c" cx="358" cy="69" r="3.5"/>
+          <circle class="no" cx="34" cy="258" r="9"/><circle class="no-c" cx="34" cy="258" r="3.5"/>
+          <circle class="no" cx="358" cy="447" r="9"/><circle class="no-c" cx="358" cy="447" r="3.5"/>
+        </svg>
+        <div class="rotulo r1" data-reveal data-hero><b>No consultório</b><span>Bela Vista, São Paulo</span></div>
+        <div class="rotulo r2" data-reveal data-hero><b>Por vídeo</b><span>de qualquer cidade</span></div>
+        <div class="rotulo r3" data-reveal data-hero><b>Na sua casa</b><span>em São Paulo</span></div>
+        <i class="fio-pt pt-hero" style="left:50%; top:107%"></i>
+        <div class="hero-centro" data-reveal data-hero><b>toda semana</b>uma enfermeira acompanha entre as consultas</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA QUEM -->
+  <section class="sec quem bg-papel" id="para-quem" data-bg="papel">
+    <i class="fio-pt g-r" style="top:70px"></i>
+    <div class="wrap">
+      <h2 data-split>Para quem precisa de alguém olhando o <em>quadro todo</em>.</h2>
+      <div>
+        <ul class="quem-lista">
+          <li data-reveal>
+            <span class="n">i.</span>
+            <div><h3>Doenças neurológicas crônicas e graves</h3>
+            <p>Sequelas de AVC, doenças neurodegenerativas e outros quadros que mudam a rotina de quem tem e de quem cuida.</p></div>
+          </li>
+          <li data-reveal>
+            <span class="n">ii.</span>
+            <div><h3>Doenças oncológicas</h3>
+            <p>Controle de sintomas e cuidado integral ao longo do tratamento, junto com a equipe que já acompanha o paciente.</p></div>
+          </li>
+          <li data-reveal>
+            <span class="n">iii.</span>
+            <div><h3>Necessidades especiais de saúde</h3>
+            <p>Pacientes que dependem de cuidados contínuos e, muitas vezes, têm dificuldade para sair de casa.</p></div>
+          </li>
+          <li data-reveal>
+            <span class="n">iv.</span>
+            <div><h3>E a família que cuida</h3>
+            <p>Quem acompanha o paciente também precisa entender o que está acontecendo e saber o que fazer.</p></div>
+          </li>
+        </ul>
+        <div class="paliativo" data-reveal>
+          <p>Cuidado paliativo <em>não é desistir</em>. É tratar a dor, a falta de ar, a angústia e organizar a vida com a doença, em qualquer fase.</p>
+          <small>Ele pode começar no diagnóstico e caminhar junto com os outros tratamentos.</small>
+        </div>
+      </div>
+    </div>
+    <i class="fio-pt g-r" style="bottom:70px" data-loop="26"></i>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto bg-tinta is-ink" data-bg="tinta">
+    <i class="fio-pt g-r" style="top:25%"></i>
+    <i class="fio-pt g-r" style="bottom:25%"></i>
+    <div class="wrap">
+      <blockquote data-manifesto>O foco é o <em>cuidado</em>, e não a minha pessoa. Cuidar de alguém com uma doença grave é olhar a pessoa inteira, a família ao lado dela e o que acontece entre uma consulta e outra.</blockquote>
+      <cite>Dra. Camila Galvão</cite>
+    </div>
+  </section>
+
+  <!-- ATENDIMENTO -->
+  <section class="sec atend bg-la" id="atendimento" data-bg="la">
+    <i class="fio-pt g-r" style="top:60px"></i>
+    <i class="fio-pt g-r" style="bottom:40px"></i>
+    <div class="wrap">
+      <div class="atend-top">
+        <h2 data-split>Três formas de ser atendido, <em>um</em> só acompanhamento.</h2>
+        <p data-reveal>O formato muda conforme o momento do paciente. O cuidado continua o mesmo, com a mesma médica e a mesma enfermeira.</p>
+      </div>
+      <div class="bento">
+        <article class="card c-enf" data-reveal>
+          <svg class="semana" viewBox="0 0 300 300" aria-hidden="true">
+            <circle class="anel" cx="150" cy="150" r="110"/>
+            <circle class="dia" cx="150" cy="40" r="8"/>
+            <circle class="dia" cx="236" cy="81" r="8"/>
+            <circle class="dia" cx="257" cy="174" r="8"/>
+            <circle class="dia" cx="198" cy="249" r="8"/>
+            <circle class="dia" cx="102" cy="249" r="8"/>
+            <circle class="dia" cx="43" cy="174" r="8"/>
+            <circle class="dia" cx="64" cy="81" r="8"/>
+            <text x="150" y="156" text-anchor="middle">7 dias</text>
+          </svg>
+          <span class="quando"><i></i>Toda semana</span>
+          <h3>Uma enfermeira <em>acompanhando</em> entre as consultas</h3>
+          <p>O monitoramento semanal mantém a médica informada sobre sintomas, medicações e rotina. Se algo muda, o plano de cuidado se ajusta sem esperar a próxima consulta.</p>
+        </article>
+        <article class="card c-cons" data-reveal>
+          <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 38V16l14-9 14 9v22"/><path d="M17 38V26h10v12"/><path d="M4 38h36"/></svg>
+          <span class="quando"><i></i>Sextas</span>
+          <h3>No consultório</h3>
+          <p>Rua Barata Ribeiro, 190, conj. 25, na Bela Vista. Consulta presencial, sem pressa.</p>
+        </article>
+        <article class="card c-tele" data-reveal>
+          <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="9" width="34" height="22" rx="3"/><path d="M16 37h12M22 31v6"/><circle cx="22" cy="19" r="4"/></svg>
+          <span class="quando"><i></i>Segundas e quartas à tarde</span>
+          <h3>Por vídeo</h3>
+          <p>Teleconsulta para pacientes de qualquer cidade, com a família podendo participar de onde estiver.</p>
+        </article>
+        <article class="card c-casa" data-reveal>
+          <div>
+            <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><path d="M6 20 22 7l16 13"/><path d="M10 17v20h24V17"/><path d="M22 24v8M18 28h8"/></svg>
+            <h3>Na sua casa</h3>
+            <p>Visita domiciliar em São Paulo para quem tem dificuldade de se deslocar. A médica conhece o ambiente, a rotina e quem cuida, e o plano sai pensado para a vida real do paciente.</p>
+          </div>
+          <span class="quando"><i></i>Sextas</span>
+        </article>
+      </div>
+      <p class="atend-nota" data-reveal>Atendimento particular. Os horários são combinados pelo WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="sec como bg-la" id="como-funciona" data-bg="la">
+    <div class="wrap">
+      <div class="como-intro">
+        <h2 data-split>Do primeiro contato ao <em>acompanhamento</em> de toda semana.</h2>
+        <p data-reveal>Um caminho simples, pensado para quem já está cansado de correr atrás de respostas.</p>
+      </div>
+      <ol class="passos">
+        <li><span class="dot"></span><i class="fio-pt"></i>
+          <span class="k">um</span><h3>Você manda uma mensagem</h3>
+          <p>Pelo WhatsApp, conta brevemente o caso. Juntos, definimos se o melhor é consultório, vídeo ou visita em casa.</p></li>
+        <li><span class="dot"></span><i class="fio-pt"></i>
+          <span class="k">dois</span><h3>Primeira consulta, com tempo</h3>
+          <p>História completa, exames, medicações e, principalmente, o que mais importa para o paciente e para a família.</p></li>
+        <li><span class="dot"></span><i class="fio-pt"></i>
+          <span class="k">três</span><h3>Um plano de cuidado</h3>
+          <p>Como controlar os sintomas, como ajustar as medicações, quais os próximos passos e o que fazer se algo mudar.</p></li>
+        <li><span class="dot"></span><i class="fio-pt"></i>
+          <span class="k">quatro</span><h3>Monitoramento semanal</h3>
+          <p>A enfermeira acompanha o paciente toda semana e mantém a médica a par de cada mudança.</p></li>
+        <li><span class="dot"></span><i class="fio-pt"></i>
+          <span class="k">cinco</span><h3>Reavaliações</h3>
+          <p>O plano muda quando o paciente muda. As consultas de retorno acontecem no formato que fizer mais sentido.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sec sobre bg-papel" id="sobre" data-bg="papel">
+    <div class="wrap">
+      <div class="sobre-txt">
+        <h2 data-split>Neurologista que escolheu cuidar de quem precisa de <em>mais</em> que uma consulta.</h2>
+        <p data-reveal>Atendo pessoas com doenças complexas, oncológicas e neurológicas, que precisam de cuidado integral. Meu trabalho é juntar as peças: sintomas, medicações, exames, a rotina da casa e as decisões da família.</p>
+        <div class="anos" data-reveal>
+          <b class="num" data-anos>19</b>
+          <span>anos de medicina, desde 2007</span>
+        </div>
+        <ul class="formacao" data-reveal>
+          <li>Neurologia, com complementação especializada em neurovascular</li>
+          <li>Especialização em cuidados paliativos</li>
+          <li>Mestrado em genética do autismo</li>
+          <li>Pós-graduação em pesquisa clínica</li>
+          <li>MBA em gestão de saúde</li>
+        </ul>
+        <p class="registro" data-reveal>Dra. Camila Galvão · Médica neurologista · CRM-SP [CONFIRMAR] · RQE [CONFIRMAR]</p>
+      </div>
+      <div class="retrato" data-retrato>
+        <div class="chao"></div>
+        <div class="arco"></div>
+        <svg class="arco-fio" viewBox="0 0 460 584" preserveAspectRatio="none" aria-hidden="true"><path d="M150,584 L4,584 L4,230 C4,105 105,4 230,4 C355,4 456,105 456,230 L456,584 L230,584"/></svg>
+        <div class="foto"><img src="/img/camila-sobre-700.webp" srcset="/img/camila-sobre-700.webp 700w, /img/camila-sobre-1200.webp 1200w" sizes="(max-width: 1020px) 440px, 480px" width="700" height="1003" alt="Retrato da Dra. Camila Galvão, de óculos e suéter cinza" loading="lazy" decoding="async"></div>
+        <i class="fio-pt pt-retrato"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANTES DA CONSULTA -->
+  <section class="sec antes bg-la" data-bg="la">
+    <i class="fio-pt g-r" style="top:60px"></i>
+    <i class="fio-pt g-r" style="bottom:60px"></i>
+    <div class="wrap">
+      <h2 data-split>Para a primeira consulta render, traga <em>três</em> coisas.</h2>
+      <div class="antes-grid">
+        <div data-reveal>
+          <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M11 4h13l7 7v25H11z"/><path d="M24 4v7h7"/><path d="M16 20h10M16 26h10"/></svg>
+          <h3>Exames anteriores</h3>
+          <p>Laudos, imagens e resultados recentes. Mesmo os antigos ajudam a contar a história.</p>
+        </div>
+        <div data-reveal>
+          <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="15" width="26" height="12" rx="6" transform="rotate(-35 20 21)"/><path d="m15.5 26.5 9-9"/></svg>
+          <h3>Receitas em uso</h3>
+          <p>As receitas das medicações de uso contínuo, com as doses que o paciente toma hoje.</p>
+        </div>
+        <div data-reveal>
+          <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="13" r="5"/><circle cx="27" cy="15" r="4"/><path d="M4 34c0-6 4.5-10 10-10s10 4 10 10"/><path d="M24 25c1-.6 2-.9 3-.9 4.5 0 8 3.4 8 8.9"/></svg>
+          <h3>Um familiar, se possível</h3>
+          <p>Quem acompanha o dia a dia costuma ter dúvidas importantes e informações que fazem diferença.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONDE E QUANDO -->
+  <section class="sec onde bg-papel" id="onde" data-bg="papel">
+    <i class="fio-pt g-r" style="top:60px"></i>
+    <i class="fio-pt g-r" style="bottom:40px"></i>
+    <div class="wrap">
+      <div>
+        <h2 data-split>Onde e <em>quando</em>.</h2>
+        <p class="endereco" data-reveal>Rua Barata Ribeiro, 190, conj. 25<br>Bela Vista, São Paulo</p>
+        <a class="link-line" data-reveal href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Barata+Ribeiro%2C+190%2C+Bela+Vista%2C+S%C3%A3o+Paulo+-+SP" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      </div>
+      <div data-reveal>
+        <table class="agenda">
+          <caption class="sr">Dias de atendimento</caption>
+          <tr><th scope="row">Segunda</th><td>Teleconsulta, à tarde</td></tr>
+          <tr><th scope="row">Quarta</th><td>Teleconsulta, à tarde</td></tr>
+          <tr><th scope="row">Sexta</th><td>Consultório e visitas domiciliares</td></tr>
+        </table>
+        <p class="onde-nota">Atendimento particular. O horário exato é combinado pelo WhatsApp (11) 97566-6362.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMADA FINAL -->
+  <section class="final bg-tinta is-ink" data-bg="tinta">
+    <div class="wrap">
+      <div>
+        <h2 data-split>Me conte o caso e encontramos juntos o <em>cuidado</em> certo.</h2>
+        <p data-reveal>Uma mensagem pelo WhatsApp basta para começar. Eu respondo e combinamos a melhor forma de atendimento para o paciente e para a família.</p>
+        <a class="btn btn-light js-wa" href="#" data-reveal data-magnet>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+      <svg class="fecho" viewBox="0 0 300 420" aria-hidden="true"><path d="M150,0 C150,90 150,140 150,190 C150,250 92,262 92,214 C92,166 208,166 208,214 C208,262 150,250 150,300 C150,340 150,380 150,404"/><circle cx="150" cy="408" r="5"/></svg>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>
+      <b>Elo</b>
+      <p>Cuidado integral · Dra. Camila Galvão</p>
+      <p>Médica neurologista · CRM-SP [CONFIRMAR] · RQE [CONFIRMAR]</p>
+    </div>
+    <div>
+      <p>Rua Barata Ribeiro, 190, conj. 25</p>
+      <p>Bela Vista, São Paulo, SP</p>
+    </div>
+    <div>
+      <p><a class="js-wa" href="#">WhatsApp (11) 97566-6362</a></p>
+      <p>Atendimento particular</p>
+    </div>
+    <small>As informações deste site têm caráter informativo e não substituem uma consulta médica.</small>
+  </div>
+</footer>
+
+<a class="wa js-wa" href="#" aria-label="Conversar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script src="/vendor/gsap.min.js" defer></script>
+<script src="/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/vendor/lenis.min.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var WA = 'https://wa.me/5511975666362?text=' + encodeURIComponent('Olá, Dra. Camila. Gostaria de agendar um atendimento.');
+  document.querySelectorAll('.js-wa').forEach(function (a) { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
+
+  var html = document.documentElement;
+  var reduce = html.classList.contains('rm');
+
+  // Anos de medicina sempre atualizados
+  var anosEl = document.querySelector('[data-anos]');
+  var ANOS = new Date().getFullYear() - 2007;
+  if (anosEl) anosEl.textContent = ANOS;
+
+  // Menu mobile com máscara circular a partir do botão
+  var menuBtn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+  function setMenu(open) {
+    var r = menuBtn.getBoundingClientRect();
+    menu.style.setProperty('--mx', (r.left + r.width / 2) + 'px');
+    menu.style.setProperty('--my', (r.top + r.height / 2) + 'px');
+    document.body.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    if (window.__lenis) open ? window.__lenis.stop() : window.__lenis.start();
+  }
+  menuBtn.addEventListener('click', function () { setMenu(!document.body.classList.contains('menu-open')); });
+  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && document.body.classList.contains('menu-open')) setMenu(false); });
+
+  // Botão do WhatsApp no celular: some ao descer (para não cobrir o texto) e volta ao subir
+  var wa = document.querySelector('.wa'), lastY = window.scrollY;
+  if (window.innerWidth <= 760) wa.classList.add('is-hidden');
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY;
+    if (window.innerWidth <= 760) wa.classList.toggle('is-hidden', y < 420 || y > lastY);
+    lastY = y;
+  }, { passive: true });
+
+  // Cabeçalho sólido após rolar
+  var top = document.querySelector('.top');
+  function onScrollHeader() { top.classList.toggle('is-solid', window.scrollY > 40); }
+  window.addEventListener('scroll', onScrollHeader, { passive: true }); onScrollHeader();
+
+  if (reduce || !window.gsap || !window.ScrollTrigger) return;
+  window.__siteReady = true;
+
+  gsap.registerPlugin(ScrollTrigger);
+  var EASE = 'expo.out';
+  var isFine = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var isMobile = window.matchMedia('(max-width: 760px)').matches;
+
+  // Lenis: rolagem com inércia
+  var lenis = new Lenis({ duration: 1.2, easing: function (t) { return 1 - Math.pow(2, -10 * t); } });
+  window.__lenis = lenis;
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+  gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href'); if (id.length < 2) return;
+      var el = document.querySelector(id); if (!el) return;
+      e.preventDefault(); lenis.scrollTo(el, { offset: -70, duration: 1.6 });
+    });
+  });
+
+  // Divide títulos em palavras, preservando <em> e o sublinhado
+  function split(el) {
+    function walk(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+        if (n.nodeType === 3) {
+          var parts = n.textContent.split(/(\s+)/), frag = document.createDocumentFragment();
+          parts.forEach(function (p) {
+            if (!p) return;
+            if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var w = document.createElement('span'); w.className = 'w';
+            var i = document.createElement('span'); i.className = 'wi'; i.textContent = p;
+            w.appendChild(i); frag.appendChild(w);
+          });
+          n.parentNode.replaceChild(frag, n);
+        } else if (n.nodeType === 1 && n.tagName !== 'svg') walk(n);
+      });
+    }
+    walk(el); el.style.visibility = 'visible';
+    return el.querySelectorAll('.wi');
+  }
+
+  // Fundo que muda de forma gradual com a rolagem
+  var COLORS = { papel: '#F5F2EC', la: '#E6E2DC', tinta: '#1B2826' };
+  html.classList.add('js-bg');
+  var secs = Array.prototype.slice.call(document.querySelectorAll('main > section[data-bg]:not(.is-ink)'));
+  document.body.style.backgroundColor = COLORS[secs[0].dataset.bg];
+  var bounds = secs.slice(1).map(function (sec, i) { return { el: sec, from: COLORS[secs[i].dataset.bg], to: COLORS[sec.dataset.bg] }; });
+  function updateBg() {
+    var vh = window.innerHeight, color = COLORS[secs[0].dataset.bg];
+    for (var i = 0; i < bounds.length; i++) {
+      var t = bounds[i].el.getBoundingClientRect().top;
+      var p = (vh * 0.85 - t) / (vh * 0.55);
+      if (p <= 0) break;
+      color = p >= 1 ? bounds[i].to : gsap.utils.interpolate(bounds[i].from, bounds[i].to, p);
+    }
+    document.body.style.backgroundColor = color;
+  }
+  lenis.on('scroll', updateBg); window.addEventListener('scroll', updateBg, { passive: true }); updateBg();
+  // Blocos escuros entram como um painel que se abre, sem corte seco
+  document.querySelectorAll('main > section.is-ink').forEach(function (s) {
+    gsap.fromTo(s, { clipPath: 'inset(0% 4% 0% 4% round 40px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'none',
+      scrollTrigger: { trigger: s, start: 'top 95%', end: 'top 25%', scrub: true } });
+  });
+
+  // ---------- O fio contínuo ----------
+  var fioSvg = document.querySelector('.fio'), fioPath = fioSvg.querySelector('path');
+  var fioLen = 0, env = [], STEP = 6;
+  function buildFio() {
+    var docH = document.documentElement.scrollHeight, W = document.documentElement.clientWidth;
+    fioSvg.setAttribute('viewBox', '0 0 ' + W + ' ' + docH);
+    fioSvg.style.height = docH + 'px';
+    var pts = Array.prototype.slice.call(document.querySelectorAll('.fio-pt')).filter(function (el) { return el.getClientRects().length; }).map(function (el) {
+      var r = el.getBoundingClientRect();
+      return { x: r.left + r.width / 2, y: r.top + window.scrollY + r.height / 2, loop: +(el.dataset.loop || 0), end: el.hasAttribute('data-end') };
+    });
+    var finalPt = document.querySelector('.final [data-end]');
+    if (finalPt) {
+      var last = pts[pts.length - 1];
+    }
+    var d = 'M' + pts[0].x + ',' + pts[0].y;
+    for (var i = 1; i < pts.length; i++) {
+      var a = pts[i - 1], p = pts[i], dy = (p.y - a.y) * 0.5;
+      d += ' C' + a.x + ',' + (a.y + dy) + ' ' + p.x + ',' + (p.y - dy) + ' ' + p.x + ',' + p.y;
+      if (p.loop && !isMobile) {
+        var r = p.loop * (isMobile ? .7 : 1);
+        d += ' a' + r + ',' + r + ' 0 1 1 0,' + (2 * r) + ' a' + r + ',' + r + ' 0 1 1 0,' + (-2 * r);
+      }
+    }
+    fioPath.setAttribute('d', d);
+    fioLen = fioPath.getTotalLength();
+    fioPath.style.strokeDasharray = fioLen;
+    env = []; var m = -Infinity;
+    for (var s = 0; s <= fioLen; s += STEP) { var y = fioPath.getPointAtLength(s).y; m = Math.max(m, y); env.push(m); }
+    drawFio();
+  }
+  function drawFio() {
+    if (!fioLen) return;
+    var target = window.scrollY + window.innerHeight * 0.62;
+    var lo = 0, hi = env.length - 1;
+    if (env[hi] <= target) lo = hi; else {
+      while (lo < hi) { var mid = (lo + hi + 1) >> 1; if (env[mid] <= target) lo = mid; else hi = mid - 1; }
+    }
+    fioPath.style.strokeDashoffset = fioLen - lo * STEP;
+  }
+  lenis.on('scroll', drawFio);
+  window.addEventListener('scroll', drawFio, { passive: true });
+
+  // ---------- Revelações ----------
+  function setupReveals() {
+    document.querySelectorAll('[data-split]:not([data-split-now])').forEach(function (h) {
+      var words = split(h);
+      gsap.set(words, { yPercent: 110 });
+      gsap.to(words, { yPercent: 0, duration: 1.2, ease: EASE, stagger: 0.06,
+        scrollTrigger: { trigger: h, start: 'top 82%', once: true } });
+    });
+    document.querySelectorAll('[data-reveal]:not([data-hero])').forEach(function (el) {
+      gsap.to(el, { opacity: 1, y: 0, duration: 1.2, ease: EASE,
+        scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
+    });
+
+    // Manifesto: cada palavra ganha cor com a rolagem
+    var q = document.querySelector('[data-manifesto]');
+    if (q) {
+      (function wrapWords(node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+          if (n.nodeType === 3) {
+            var f = document.createDocumentFragment();
+            n.textContent.split(/(\s+)/).forEach(function (p) {
+              if (!p) return;
+              if (/^\s+$/.test(p)) { f.appendChild(document.createTextNode(' ')); return; }
+              var s = document.createElement('span'); s.className = 'mw'; s.textContent = p; f.appendChild(s);
+            });
+            n.parentNode.replaceChild(f, n);
+          } else if (n.nodeType === 1) wrapWords(n);
+        });
+      })(q);
+      gsap.to(q.querySelectorAll('.mw'), { opacity: 1, ease: 'none', stagger: 0.1,
+        scrollTrigger: { trigger: q, start: 'top 75%', end: 'bottom 45%', scrub: true } });
+    }
+
+    // Passos: acendem quando o fio passa
+    document.querySelectorAll('.passos li').forEach(function (li) {
+      ScrollTrigger.create({ trigger: li, start: 'top 62%', toggleClass: { targets: li, className: 'on' } });
+      gsap.fromTo(li.querySelectorAll('.k, h3, p'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 1.2, ease: EASE, stagger: .08,
+        scrollTrigger: { trigger: li, start: 'top 75%', once: true } });
+    });
+
+    // Semana da enfermeira: os dias acendem um a um
+    var dias = document.querySelectorAll('.semana .dia');
+    gsap.fromTo('.semana .anel', { strokeDasharray: 692, strokeDashoffset: 692 }, { strokeDashoffset: 0, ease: 'none',
+      scrollTrigger: { trigger: '.c-enf', start: 'top 80%', end: 'center 50%', scrub: true } });
+    dias.forEach(function (d, i) {
+      ScrollTrigger.create({ trigger: '.c-enf', start: 'top+=' + (i * 40) + ' 70%', toggleClass: { targets: d, className: 'on' } });
+    });
+
+    // Retrato: o fio desenha o arco e a foto surge de dentro dele
+    var arcPath = document.querySelector('.arco-fio path');
+    var al = arcPath.getTotalLength();
+    gsap.set(arcPath, { strokeDasharray: al, strokeDashoffset: al });
+    var tl = gsap.timeline({ scrollTrigger: { trigger: '[data-retrato]', start: 'top 85%', end: 'center 55%', scrub: true } });
+    tl.to(arcPath, { strokeDashoffset: 0, ease: 'none' }, 0)
+      .fromTo('.arco', { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', ease: 'none' }, 0)
+      .fromTo('.foto', { yPercent: 8, opacity: 0, scale: 1.05 }, { yPercent: 0, opacity: 1, scale: 1, ease: 'none' }, 0.1);
+
+    // Chamada final: o fio fecha o laço
+    var fp = document.querySelector('.fecho path'), fpl = fp.getTotalLength();
+    gsap.set(fp, { strokeDasharray: fpl, strokeDashoffset: fpl });
+    gsap.set('.fecho circle', { scale: 0, transformOrigin: 'center', transformBox: 'fill-box' });
+    gsap.timeline({ scrollTrigger: { trigger: '.final', start: 'top 70%', end: 'bottom 85%', scrub: true } })
+      .to(fp, { strokeDashoffset: 0, ease: 'none' })
+      .to('.fecho circle', { scale: 1, ease: 'none', duration: 0.1 });
+
+    // Odômetro dos anos
+    var obj = { v: 0 };
+    gsap.to(obj, { v: ANOS, duration: 1.2, ease: EASE, onUpdate: function () { anosEl.textContent = Math.round(obj.v); },
+      scrollTrigger: { trigger: anosEl, start: 'top 85%', once: true } });
+
+    // Parallax na saída da hero
+    gsap.to('.hero-txt', { yPercent: -12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.hero-mapa', { yPercent: -22, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  }
+
+  // ---------- Hero ----------
+  var heroWords = split(document.querySelector('[data-split-now]'));
+  gsap.set(heroWords, { yPercent: 110 });
+  var subPath = document.querySelector('.sub-fio path'), sl = subPath.getTotalLength();
+  gsap.set(subPath, { strokeDasharray: sl, strokeDashoffset: sl });
+  var laco = document.querySelector('.hero-mapa .laco'), ll = laco.getTotalLength();
+  gsap.set(laco, { strokeDasharray: ll, strokeDashoffset: ll });
+  gsap.set('.hero-mapa .no, .hero-mapa .no-c', { scale: 0, transformOrigin: 'center', transformBox: 'fill-box' });
+
+  function playHero() {
+    var t = gsap.timeline();
+    t.to(heroWords, { yPercent: 0, duration: 1.2, ease: EASE, stagger: 0.06 }, 0)
+     .to(subPath, { strokeDashoffset: 0, duration: 1.2, ease: EASE }, 0.5)
+     .to(laco, { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut' }, 0.1)
+     .to('.hero-mapa .no, .hero-mapa .no-c', { scale: 1, duration: 0.9, ease: EASE, stagger: 0.25 }, 0.8)
+     .to('[data-hero]', { opacity: 1, y: 0, duration: 1.2, ease: EASE, stagger: 0.1 }, 0.6);
+    return t;
+  }
+
+  // ---------- Abertura ----------
+  var intro = document.querySelector('.intro');
+  function startPage() {
+    setupReveals();
+    buildFio();
+    ScrollTrigger.refresh();
+  }
+  function runIntro() {
+    lenis.stop();
+    var f = intro.querySelector('.intro-fio'), fl = f.getTotalLength();
+    gsap.set(f, { strokeDasharray: fl, strokeDashoffset: fl });
+    var safety = setTimeout(finish, 3200);
+    var done = false;
+    function finish() {
+      if (done) return; done = true; clearTimeout(safety);
+      gsap.to(intro, { clipPath: 'inset(0 0 100% 0)', duration: 0.9, ease: 'expo.inOut', onComplete: function () { intro.remove(); } });
+      lenis.start();
+      playHero();
+    }
+    gsap.timeline({ onComplete: finish })
+      .to(f, { strokeDashoffset: 0, duration: 1.6, ease: 'power2.inOut' }, 0)
+      .to('.intro-nome', { opacity: 1, y: -6, duration: 0.9, ease: EASE }, 0.7)
+      .to('.intro-sub', { opacity: 1, duration: 0.6, ease: EASE }, 1.0)
+      .to({}, { duration: 0.3 });
+  }
+
+  if (document.fonts && document.fonts.ready) {
+    Promise.race([document.fonts.ready, new Promise(function (r) { setTimeout(r, 1200); })]).then(go);
+  } else go();
+  var started = false;
+  function go() {
+    if (started) return; started = true;
+    startPage();
+    if (intro) runIntro(); else playHero();
+  }
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { isMobile = window.matchMedia('(max-width: 760px)').matches; ScrollTrigger.refresh(); buildFio(); }, 200); });
+  window.addEventListener('load', function () { setTimeout(function () { ScrollTrigger.refresh(); buildFio(); }, 100); });
+
+  // ---------- Cursor e botões magnéticos (só desktop) ----------
+  if (isFine) {
+    html.classList.add('has-cursor');
+    var c = document.querySelector('.cursor'), cx = 0, cy = 0, tx = 0, ty = 0;
+    window.addEventListener('mousemove', function (e) { tx = e.clientX; ty = e.clientY; c.classList.add('on'); }, { passive: true });
+    document.addEventListener('mouseleave', function () { c.classList.remove('on'); });
+    gsap.ticker.add(function () { cx += (tx - cx) * 0.2; cy += (ty - cy) * 0.2; c.style.transform = 'translate(' + cx + 'px,' + cy + 'px)'; });
+    document.querySelectorAll('a, button').forEach(function (el) {
+      el.addEventListener('mouseenter', function () { c.classList.add('big'); });
+      el.addEventListener('mouseleave', function () { c.classList.remove('big'); });
+    });
+    document.querySelectorAll('[data-magnet]').forEach(function (b) {
+      b.addEventListener('mousemove', function (e) {
+        var r = b.getBoundingClientRect();
+        gsap.to(b, { x: (e.clientX - r.left - r.width / 2) * 0.28, y: (e.clientY - r.top - r.height / 2) * 0.35, duration: 0.6, ease: EASE });
+      });
+      b.addEventListener('mouseleave', function () { gsap.to(b, { x: 0, y: 0, duration: 0.9, ease: 'elastic.out(1, .4)' }); });
+    });
+  }
+});
+</script>
+</body>
+</html>
