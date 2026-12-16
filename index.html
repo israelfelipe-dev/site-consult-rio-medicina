@@ -6,7 +6,7 @@
 <title>Dra. Camila Galvão | Neurologia e cuidados paliativos em São Paulo</title>
 <meta name="description" content="Cuidado médico integral para pessoas com doenças neurológicas e oncológicas complexas. Consultório na Bela Vista, teleconsulta e visita domiciliar em São Paulo, com acompanhamento semanal de enfermagem.">
 <link rel="canonical" href="https://site-consult-rio-medicina.vercel.app/">
-<meta name="theme-color" content="#F5F2EC">
+<meta name="theme-color" content="#FBF9F5">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Dra. Camila Galvão | Neurologia e cuidados paliativos em São Paulo">
@@ -74,14 +74,15 @@
 <style>
 :root{
   --ardosia:#2E4642;
-  --papel:#F5F2EC;
-  --la:#E6E2DC;
-  --tartaruga:#8C4F2B;
-  --texto:#22211F;
+  --papel:#FCFAF6;
+  --la:#F0EAE1;
+  --tartaruga:#9A5126;
+  --tartaruga-clara:#E0AC84;
+  --texto:#1D1C1A;
   --tinta:#1B2826;
-  --papel-60:rgba(245,242,236,.62);
-  --texto-70:rgba(34,33,31,.72);
-  --linha:rgba(34,33,31,.14);
+  --papel-60:rgba(251,249,245,.76);
+  --texto-70:rgba(29,28,26,.80);
+  --linha:rgba(29,28,26,.16);
 
   --serif:"Newsreader", "Iowan Old Style", Georgia, serif;
   --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -121,7 +122,7 @@ p{margin:0 0 1em}
 :focus-visible{outline:2px solid var(--tartaruga); outline-offset:3px; border-radius:4px}
 
 /* grão */
-.grain{position:fixed; inset:0; pointer-events:none; z-index:90; opacity:.07; mix-blend-mode:multiply;
+.grain{position:fixed; inset:0; pointer-events:none; z-index:90; opacity:.035; mix-blend-mode:multiply;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
 
 /* botões */
@@ -142,7 +143,7 @@ p{margin:0 0 1em}
 
 /* cabeçalho */
 .top{position:fixed; inset:0 0 auto; z-index:60; transition:background-color var(--d1) var(--ease), box-shadow var(--d1) var(--ease)}
-.top.is-solid{background:rgba(245,242,236,.9); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 var(--linha)}
+.top.is-solid{background:rgba(251,249,245,.92); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 var(--linha)}
 .top .wrap{display:flex; align-items:center; justify-content:space-between; height:76px}
 .marca{display:flex; align-items:baseline; gap:.55em; text-decoration:none; color:var(--texto)}
 .marca b{font:italic 300 1.7rem/1 var(--serif); white-space:nowrap; color:var(--ardosia)}
@@ -163,7 +164,7 @@ p{margin:0 0 1em}
   transition:clip-path var(--d3) var(--ease), visibility 0s linear var(--d3)}
 .menu-open .menu{clip-path:circle(150% at var(--mx, 90%) var(--my, 38px)); visibility:visible; transition:clip-path var(--d3) var(--ease), visibility 0s}
 .menu a{font:300 2.4rem/1.25 var(--serif); text-decoration:none; padding:.2em 0; display:block}
-.menu a em{color:#C99A78}
+.menu a em{color:var(--tartaruga-clara)}
 .menu a.btn{margin-top:2rem; font:500 1rem/1 var(--sans); padding:0 1.6em; display:inline-flex; align-items:center; align-self:flex-start}
 .menu-open .top{background:transparent; box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none}
 .menu-open .marca b, .menu-open .marca span{color:var(--papel)}
@@ -180,11 +181,11 @@ p{margin:0 0 1em}
 main{position:relative; z-index:1}
 section{position:relative}
 .sec{padding:clamp(96px, 13vw, 180px) 0}
-.bg-papel{background:var(--papel)} .bg-la{background:var(--la)} .bg-tinta{background:var(--tinta)}
+.bg-papel{background:var(--papel)} .bg-la{background:var(--la)} .bg-tinta{background:var(--tinta)} .bg-ardosia{background:var(--ardosia)}
 .js-bg .sec:not(.is-ink), .js-bg .hero{background:transparent}
 .is-ink{margin-top:-1px}
 .is-ink{color:var(--papel)}
-.is-ink h2 em{color:#C99A78}
+.is-ink h2 em{color:var(--tartaruga-clara)}
 
 /* revelações */
 .motion [data-reveal]{opacity:0; transform:translateY(16px)}
@@ -229,7 +230,7 @@ section{position:relative}
 .manifesto blockquote{margin:0; max-width:22ch; font:300 clamp(2.1rem, 4.8vw, 4.3rem)/1.12 var(--serif); letter-spacing:-.015em}
 .manifesto blockquote .mw{opacity:.18; transition:none}
 .rm .manifesto blockquote .mw, .fallback .manifesto blockquote .mw{opacity:1}
-.manifesto blockquote em{font-style:italic; color:#C99A78}
+.manifesto blockquote em{font-style:italic; color:var(--tartaruga-clara)}
 .manifesto cite{display:block; margin-top:2.6rem; font:400 1rem var(--sans); font-style:normal; color:var(--papel-60)}
 .manifesto .wrap{padding-left:calc(var(--pad) + clamp(0px, 9vw, 150px))}
 
@@ -245,12 +246,12 @@ section{position:relative}
 .c-enf{grid-column:span 7; grid-row:span 2; background:var(--ardosia); color:var(--papel); min-height:480px}
 .c-enf p{color:var(--papel-60); max-width:36ch}
 .c-enf h3{font-size:clamp(2rem, 3.3vw, 3rem); line-height:1.05; font-weight:300; max-width:13ch}
-.c-enf h3 em{color:#C99A78}
-.c-enf .quando{color:#C99A78; border-color:rgba(245,242,236,.18)}
+.c-enf h3 em{color:var(--tartaruga-clara)}
+.c-enf .quando{color:var(--tartaruga-clara); border-color:rgba(245,242,236,.18)}
 .semana{position:absolute; right:clamp(-40px,-2vw,0px); top:clamp(20px, 4vw, 48px); width:min(58%, 360px); aspect-ratio:1; overflow:visible}
 .semana circle.anel{fill:none; stroke:rgba(245,242,236,.35); stroke-width:1.3}
 .semana circle.dia{fill:var(--ardosia); stroke:rgba(245,242,236,.7); stroke-width:1.3}
-.semana circle.dia.on{fill:#C99A78; stroke:#C99A78}
+.semana circle.dia.on{fill:var(--tartaruga-clara); stroke:var(--tartaruga-clara)}
 .semana text{font:400 13px var(--sans); fill:rgba(245,242,236,.7)}
 .c-cons{grid-column:span 5}
 .c-tele{grid-column:span 5}
@@ -328,8 +329,8 @@ section{position:relative}
 .final h2{max-width:14ch}
 .final p{color:var(--papel-60); max-width:36ch; margin:1.8rem 0 2.4rem}
 .fecho{width:100%; max-width:300px; justify-self:center; align-self:center; overflow:visible}
-.fecho path{fill:none; stroke:#C99A78; stroke-width:1.4; stroke-linecap:round}
-.fecho circle{fill:#C99A78}
+.fecho path{fill:none; stroke:var(--tartaruga-clara); stroke-width:1.4; stroke-linecap:round}
+.fecho circle{fill:var(--tartaruga-clara)}
 
 /* rodapé */
 .rodape{background:var(--tinta); color:var(--papel-60); font-size:.95rem; padding:0 0 110px; position:relative; z-index:1}
@@ -493,7 +494,7 @@ section{position:relative}
   </section>
 
   <!-- MANIFESTO -->
-  <section class="manifesto bg-tinta is-ink" data-bg="tinta">
+  <section class="manifesto bg-ardosia is-ink" data-bg="ardosia">
     <div class="wrap">
       <blockquote data-manifesto>Cuidar de alguém com uma doença complexa é olhar a <em>pessoa inteira</em>, a família ao lado dela e o que acontece entre uma consulta e outra.</blockquote>
       <cite>Dra. Camila Galvão</cite>
@@ -644,7 +645,7 @@ section{position:relative}
   </section>
 
   <!-- CHAMADA FINAL -->
-  <section class="final bg-tinta is-ink" data-bg="tinta">
+  <section class="final bg-ardosia is-ink" data-bg="ardosia">
     <div class="wrap">
       <div>
         <h2 data-split>Me conte o caso e encontramos juntos o <em>cuidado</em> certo.</h2>
@@ -771,7 +772,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // Fundo que muda de forma gradual com a rolagem
-  var COLORS = { papel: '#F5F2EC', la: '#E6E2DC', tinta: '#1B2826' };
+  var COLORS = { papel: '#FCFAF6', la: '#F0EAE1', tinta: '#1B2826', ardosia: '#2E4642' };
   html.classList.add('js-bg');
   var secs = Array.prototype.slice.call(document.querySelectorAll('main > section[data-bg]:not(.is-ink)'));
   document.body.style.backgroundColor = COLORS[secs[0].dataset.bg];
