@@ -145,8 +145,9 @@ p{margin:0 0 1em}
 .top.is-solid{background:rgba(245,242,236,.9); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 1px 0 var(--linha)}
 .top .wrap{display:flex; align-items:center; justify-content:space-between; height:76px}
 .marca{display:flex; align-items:baseline; gap:.55em; text-decoration:none; color:var(--texto)}
-.marca b{font:italic 300 2rem/1 var(--serif); color:var(--ardosia)}
-.marca span{font-size:.8rem; letter-spacing:.02em; color:var(--texto-70)}
+.marca b{font:italic 300 1.7rem/1 var(--serif); white-space:nowrap; color:var(--ardosia)}
+.marca .sep{font-style:normal}
+.marca span{font-size:.8rem; white-space:nowrap; letter-spacing:.02em; color:var(--texto-70)}
 .nav{display:flex; align-items:center; gap:2rem}
 .nav a:not(.btn){font-size:.95rem; text-decoration:none; color:var(--texto-70); transition:color var(--d1) var(--ease)}
 .nav a:not(.btn):hover{color:var(--texto)}
@@ -173,7 +174,7 @@ p{margin:0 0 1em}
 .fallback .intro{display:none !important}
 .intro svg{width:min(92vw, 760px); height:auto; overflow:visible}
 .intro path{fill:none; stroke:var(--tartaruga); stroke-width:1.4; stroke-linecap:round; stroke-dasharray:2400; stroke-dashoffset:2400}
-.intro .intro-nome{font:italic 300 64px var(--serif); fill:var(--ardosia); opacity:0}
+.intro .intro-nome{font:italic 300 54px var(--serif); fill:var(--ardosia); opacity:0}
 .intro .intro-sub{font:400 15px var(--sans); fill:var(--texto); opacity:0; letter-spacing:.04em}
 
 main{position:relative; z-index:1}
@@ -363,6 +364,10 @@ section{position:relative}
   body{font-size:1.0625rem}
   .nav .btn{display:none}
   .menu-btn{display:block}
+  .marca{flex-direction:column; align-items:flex-start; gap:.2em}
+  .marca b{font-size:1.45rem}
+  .marca span{font-size:.74rem}
+  .marca .sep{display:none}
   .top .wrap{height:66px}
   .hero{padding:96px 0 64px; min-height:auto}
   .hero .wrap{grid-template-columns:1fr}
@@ -397,15 +402,15 @@ section{position:relative}
 <div class="intro" aria-hidden="true">
   <svg viewBox="0 0 760 300">
     <path class="intro-fio" d="M-60,170 C80,170 160,170 250,170 C330,170 360,150 380,110 C398,72 450,62 470,100 C492,142 440,190 390,180 C330,168 340,96 400,90 C470,84 520,170 600,170 C680,170 760,170 820,170"/>
-    <text class="intro-nome" x="380" y="270" text-anchor="middle">Elo</text>
-    <text class="intro-sub" x="380" y="298" text-anchor="middle">cuidado integral</text>
+    <text class="intro-nome" x="380" y="270" text-anchor="middle">Cuidado integral</text>
+    <text class="intro-sub" x="380" y="298" text-anchor="middle">Dra. Camila Galvão</text>
   </svg>
 </div>
 
 <header class="top">
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Elo, cuidado integral. Ir para o início">
-      <b>Elo</b><span>cuidado integral · Dra. Camila Galvão</span>
+    <a class="marca" href="#inicio" aria-label="Cuidado integral, Dra. Camila Galvão. Ir para o início">
+      <b>Cuidado integral</b><span><i class="sep">·</i> Dra. Camila Galvão</span>
     </a>
     <nav class="nav" aria-label="Principal">
       <a href="#para-quem">Para quem</a>
@@ -657,8 +662,8 @@ section{position:relative}
 <footer class="rodape">
   <div class="wrap">
     <div>
-      <b>Elo</b>
-      <p>Cuidado integral · Dra. Camila Galvão</p>
+      <b>Cuidado integral</b>
+      <p>Dra. Camila Galvão</p>
       <p>Médica neurologista</p>
     </div>
     <div>

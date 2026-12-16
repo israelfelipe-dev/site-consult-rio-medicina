@@ -1,4 +1,4 @@
-# Site da Dra. Camila Galvão (Elo, cuidado integral)
+# Site da Dra. Camila Galvão (Cuidado integral)
 
 Site estático, sem etapa de build. HTML, CSS e JS ficam em `index.html`; GSAP 3.12.7, ScrollTrigger e Lenis 1.3.4 são servidos de `/vendor`.
 
@@ -23,7 +23,7 @@ Os arquivos ficam em `/img` (`camila-sobre-700.webp` e `camila-sobre-1200.webp`)
 ## Pendências [CONFIRMAR]
 
 Quando a cliente enviar CRM-SP e RQE, acrescente ao lado de "Médica neurologista" na seção Sobre e no rodapé.
-O nome "Elo" é provisório; ele aparece no cabeçalho, no menu, na abertura, no rodapé e no `og-image.jpg`.
+Ainda não há nome de marca; o topo usa "Cuidado integral · Dra. Camila Galvão", que aparece no cabeçalho, no menu, na abertura, no rodapé e no `og-image.jpg`.
 
 ## Imagens de banco
 Fotos da Unsplash (licença Unsplash, uso comercial livre, sem atribuição obrigatória), tratadas nas cores do site:
