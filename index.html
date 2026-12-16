@@ -176,16 +176,6 @@ p{margin:0 0 1em}
 .intro .intro-nome{font:italic 300 64px var(--serif); fill:var(--ardosia); opacity:0}
 .intro .intro-sub{font:400 15px var(--sans); fill:var(--texto); opacity:0; letter-spacing:.04em}
 
-/* fio contínuo da página */
-.fio{position:absolute; left:0; top:0; width:100%; pointer-events:none; z-index:0; overflow:visible; display:none}
-.motion .fio{display:block}
-.fio path{fill:none; stroke:var(--tartaruga); stroke-width:1.3; stroke-linecap:round; opacity:.75}
-.fio-pt{position:absolute; width:2px; height:2px; pointer-events:none}
-.g-r{right:calc(var(--pad) * .45)}
-.pt-retrato{right:-7%; top:40%}
-@media (max-width:760px){ .g-r{right:auto; left:8px} .pt-retrato{right:auto; left:calc(-1 * (100vw - 100%) / 2 + 8px)} }
-@media (max-width:1020px){ .pt-hero{display:none} }
-
 main{position:relative; z-index:1}
 section{position:relative}
 .sec{padding:clamp(96px, 13vw, 180px) 0}
@@ -196,7 +186,7 @@ section{position:relative}
 .is-ink h2 em{color:#C99A78}
 
 /* revelações */
-.motion [data-reveal]{opacity:0; transform:translateY(28px)}
+.motion [data-reveal]{opacity:0; transform:translateY(16px)}
 .motion [data-split]{visibility:hidden}
 .fallback [data-reveal]{opacity:1 !important; transform:none !important}
 .fallback [data-split]{visibility:visible !important}
@@ -212,17 +202,9 @@ section{position:relative}
 .hero h1 .sub-fio path{fill:none; stroke:var(--tartaruga); stroke-width:2; stroke-linecap:round}
 .hero-lead{max-width:34ch; margin:2rem 0 2.4rem; font-size:clamp(1.125rem, 1.4vw, 1.3rem); color:var(--texto-70)}
 .hero-ctas{display:flex; flex-wrap:wrap; gap:12px}
-.hero-mapa{position:relative; aspect-ratio:1/1.04; width:100%; max-width:520px; justify-self:end}
-.hero-mapa svg{position:absolute; inset:0; width:100%; height:100%; overflow:visible}
-.hero-mapa .laco{fill:none; stroke:var(--tartaruga); stroke-width:1.4; stroke-linecap:round}
-.hero-mapa .no{fill:var(--papel); stroke:var(--ardosia); stroke-width:1.4}
-.hero-mapa .no-c{fill:var(--ardosia)}
-.rotulo{position:absolute; font-size:.95rem; line-height:1.35; max-width:13em}
-.rotulo b{display:block; font:italic 400 1.5rem/1.1 var(--serif); color:var(--ardosia); margin-bottom:.15em}
-.rotulo span{color:var(--texto-70)}
-.r1{left:24%; width:44%; top:10%; text-align:right} .r2{left:11%; top:45%} .r3{left:24%; width:44%; top:79%; text-align:right}
-.hero-centro{position:absolute; left:63%; top:50%; translate:-50% -50%; text-align:center; font-size:.9rem; color:var(--texto-70); width:11em; line-height:1.4}
-.hero-centro b{display:block; font:italic 300 2.1rem/1 var(--serif); color:var(--tartaruga); margin-bottom:.2em}
+.hero-fio{position:relative; width:100%; max-width:420px; aspect-ratio:420/520; justify-self:end}
+.hero-fio svg{position:absolute; inset:0; width:100%; height:100%; overflow:visible}
+.hero-fio .laco{fill:none; stroke:var(--tartaruga); stroke-width:1.4; stroke-linecap:round}
 
 /* para quem */
 .quem .wrap{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(32px, 6vw, 110px)}
@@ -254,15 +236,13 @@ section{position:relative}
 .card{border-radius:28px; padding:clamp(26px, 3vw, 40px); background:var(--papel); position:relative; overflow:hidden; min-height:260px; display:flex; flex-direction:column}
 .card h3{margin:auto 0 .6rem}
 .card p{margin:0; color:var(--texto-70); font-size:1.05rem}
-.card .quando{display:inline-flex; align-items:center; gap:.5em; font-size:.92rem; color:var(--texto); border:1px solid var(--linha); border-radius:999px; padding:.35em .9em; align-self:flex-start}
-.card .quando i{width:6px; height:6px; border-radius:50%; background:var(--tartaruga)}
+.card .quando{display:block; margin-top:1.4rem; padding-top:1rem; border-top:1px solid var(--linha); font:italic 400 1.1rem var(--serif); color:var(--tartaruga)}
 .card .ic{width:44px; height:44px; stroke:var(--ardosia); stroke-width:1.5; fill:none; stroke-linecap:round; stroke-linejoin:round; margin-bottom:1.5rem}
 .c-enf{grid-column:span 7; grid-row:span 2; background:var(--ardosia); color:var(--papel); min-height:560px}
 .c-enf p{color:var(--papel-60); max-width:36ch}
 .c-enf h3{font-size:clamp(2rem, 3.3vw, 3rem); line-height:1.05; font-weight:300; max-width:13ch}
 .c-enf h3 em{color:#C99A78}
-.c-enf .quando{color:var(--papel); border-color:rgba(245,242,236,.25)}
-.c-enf .quando i{background:#C99A78}
+.c-enf .quando{color:#C99A78; border-color:rgba(245,242,236,.18)}
 .semana{position:absolute; right:clamp(-40px,-2vw,0px); top:clamp(20px, 4vw, 48px); width:min(58%, 360px); aspect-ratio:1; overflow:visible}
 .semana circle.anel{fill:none; stroke:rgba(245,242,236,.35); stroke-width:1.3}
 .semana circle.dia{fill:var(--ardosia); stroke:rgba(245,242,236,.7); stroke-width:1.3}
@@ -271,6 +251,7 @@ section{position:relative}
 .c-cons{grid-column:span 5}
 .c-tele{grid-column:span 5}
 .c-casa{grid-column:span 12; flex-direction:row; align-items:flex-end; justify-content:space-between; gap:2rem; min-height:220px; background:var(--la)}
+.c-casa .quando{border-top:0; padding-top:0; margin-top:0}
 .c-casa > div{max-width:52ch}
 .c-casa h3{margin-top:0}
 .atend-nota{margin-top:1.6rem; font-size:1rem; color:var(--texto-70)}
@@ -285,11 +266,12 @@ section{position:relative}
 .passos .dot{position:absolute; left:-64px; top:.35rem; width:22px; height:22px; border-radius:50%; border:1.3px solid var(--tartaruga); background:var(--la);
   transform:translateX(-50%); margin-left:0; transition:background-color var(--d2) var(--ease), transform var(--d2) var(--ease)}
 .passos li.on .dot{background:var(--tartaruga); transform:translateX(-50%) scale(1.15)}
-.passos .fio-pt{left:-64px; top:.35rem; transform:translate(-50%, 10px)}
 .passos .k{font:italic 300 1.1rem var(--serif); color:var(--tartaruga); display:block; margin-bottom:.3rem}
 .passos h3{margin-bottom:.6rem}
 .passos p{color:var(--texto-70); max-width:44ch; margin:0}
-.rm .passos::before, .fallback .passos::before{content:""; position:absolute; left:0; top:.9rem; bottom:.5rem; width:1.3px; background:var(--tartaruga); opacity:.6}
+.passos::before{content:""; position:absolute; left:0; top:.9rem; bottom:.5rem; width:1.3px; background:var(--tartaruga); opacity:.7; transform-origin:top; transform:scaleY(var(--p, 1))}
+.motion .passos{--p:0}
+.fallback .passos{--p:1 !important}
 
 /* sobre */
 .sobre .wrap{display:grid; grid-template-columns:minmax(0,6fr) minmax(0,5fr); gap:clamp(40px, 7vw, 120px); align-items:center}
@@ -315,7 +297,7 @@ section{position:relative}
 .antes h2{max-width:16ch; margin-bottom:clamp(40px, 6vw, 72px)}
 .antes-grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:clamp(24px, 4vw, 64px)}
 .antes-grid div{border-top:1px solid var(--linha); padding-top:1.6rem}
-.antes-grid .ic{width:40px; height:40px; stroke:var(--tartaruga); stroke-width:1.5; fill:none; stroke-linecap:round; stroke-linejoin:round; margin-bottom:1.2rem}
+.antes-grid .num{display:block; font:italic 300 2.6rem/1 var(--serif); color:var(--tartaruga); margin-bottom:1rem}
 .antes-grid h3{margin-bottom:.5rem}
 .antes-grid p{color:var(--texto-70); margin:0}
 
@@ -353,13 +335,6 @@ section{position:relative}
 .wa:hover{transform:scale(1.06); background:var(--tinta)}
 .wa svg{width:28px; height:28px}
 
-/* cursor */
-.cursor{position:fixed; left:0; top:0; width:10px; height:10px; margin:-5px 0 0 -5px; border-radius:50%; background:var(--tartaruga); pointer-events:none; z-index:120;
-  opacity:0; transition:width var(--d1) var(--ease), height var(--d1) var(--ease), margin var(--d1) var(--ease), opacity var(--d1), background-color var(--d1)}
-.cursor.on{opacity:.85}
-.cursor.big{width:46px; height:46px; margin:-23px 0 0 -23px; background:rgba(140,79,43,.16)}
-@media (hover:hover) and (pointer:fine){ .has-cursor, .has-cursor a, .has-cursor button{cursor:none} }
-
 /* responsivo */
 @media (max-width: 1020px){
   .nav a:not(.btn){display:none}
@@ -370,11 +345,7 @@ section{position:relative}
   .retrato{max-width:420px; margin:8% auto 0; justify-self:center; order:-1}
   .hero{min-height:auto; padding:110px 0 72px}
   .hero .wrap{grid-template-columns:1fr}
-  .hero-mapa{order:-1; max-width:280px; justify-self:center; margin:0 auto 8px}
-  .rotulo{display:none}
-  .hero-mapa .no, .hero-mapa .no-c{display:none}
-  .hero-centro{width:10em; left:50%; font-size:.85rem}
-  .hero-centro b{font-size:1.6rem !important}
+  .hero-fio{order:-1; max-width:150px; justify-self:start; margin:0 0 -8px -10px}
   .hero h1{max-width:14ch}
 }
 @media (max-width: 760px){
@@ -384,24 +355,18 @@ section{position:relative}
   .top .wrap{height:66px}
   .hero{padding:96px 0 64px; min-height:auto}
   .hero .wrap{grid-template-columns:1fr}
-  .hero-mapa{order:-1; max-width:330px; justify-self:center; margin:0 auto 8px}
-  .rotulo{display:none}
-  .hero-mapa{max-width:250px}
-  .hero-mapa .no, .hero-mapa .no-c{display:none}
-  .hero-centro{width:10em; left:50%; font-size:.8rem}
-  .hero-centro b{font-size:1.45rem !important}
+  .hero-fio{max-width:120px}
   .fecho{max-width:200px; justify-self:end; margin-top:1rem}
-  .hero-centro b{font-size:1.6rem}
   .hero-ctas .btn{width:100%; justify-content:center}
   .atend-top{grid-template-columns:1fr}
   .c-cons, .c-tele{grid-column:span 12}
   .c-enf{min-height:520px}
-  .semana{width:62%; right:-6%; top:20px}
+  .semana{width:44%; right:-4%; top:14px}
   .c-casa{flex-direction:column; align-items:flex-start}
   .antes-grid{grid-template-columns:1fr}
   .manifesto .wrap{padding-left:var(--pad)}
   .passos{padding-left:44px}
-  .passos .dot, .passos .fio-pt{left:-44px}
+  .passos .dot{left:-44px}
   .rodape .wrap{grid-template-columns:1fr}
   .wa{width:54px; height:54px; right:14px; bottom:14px; transition:transform var(--d2) var(--ease)}
   .wa.is-hidden{transform:translateY(90px)}
@@ -415,7 +380,6 @@ section{position:relative}
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="grain" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"></div>
 
 <!-- Abertura: o fio se desenha, faz o laço do nome e segue para a hero -->
 <div class="intro" aria-hidden="true">
@@ -437,7 +401,7 @@ section{position:relative}
       <a href="#como-funciona">Como funciona</a>
       <a href="#sobre">Sobre</a>
       <a href="#onde">Onde</a>
-      <a class="btn btn-primary js-wa" href="#" data-magnet>Agendar</a>
+      <a class="btn btn-primary js-wa" href="#">Agendar</a>
     </nav>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
   </div>
@@ -452,7 +416,6 @@ section{position:relative}
   <a class="btn btn-light js-wa" href="#">Agendar pelo WhatsApp</a>
 </nav>
 
-<svg class="fio" aria-hidden="true"><path/></svg>
 
 <main id="conteudo">
 
@@ -463,7 +426,7 @@ section{position:relative}
         <h1 data-split data-split-now>Cuidado médico <span class="sub-fio"><em>inteiro</em><svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M2,20 C40,8 90,26 130,16 C160,9 185,12 198,18"/></svg></span> para quem vive com uma doença grave.</h1>
         <p class="hero-lead" data-reveal data-hero>Neurologia e cuidados paliativos no consultório, por vídeo ou na sua casa, com uma enfermeira acompanhando o paciente toda semana.</p>
         <div class="hero-ctas" data-reveal data-hero>
-          <a class="btn btn-primary js-wa" href="#" data-magnet>
+          <a class="btn btn-primary js-wa" href="#">
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             Agendar pelo WhatsApp
           </a>
@@ -471,26 +434,14 @@ section{position:relative}
         </div>
       </div>
 
-      <div class="hero-mapa" aria-label="Três formas de atendimento ligadas pelo acompanhamento semanal">
-        <svg viewBox="0 0 500 520" aria-hidden="true">
-          <path class="laco" d="M250,40 C380,40 470,140 466,262 C462,388 368,476 250,476 C128,476 34,384 34,258 C34,134 124,40 250,40 Z"/>
-          <path class="laco laco-in" d="M250,476 C250,500 250,520 250,560" />
-          <circle class="no" cx="358" cy="69" r="9"/><circle class="no-c" cx="358" cy="69" r="3.5"/>
-          <circle class="no" cx="34" cy="258" r="9"/><circle class="no-c" cx="34" cy="258" r="3.5"/>
-          <circle class="no" cx="358" cy="447" r="9"/><circle class="no-c" cx="358" cy="447" r="3.5"/>
-        </svg>
-        <div class="rotulo r1" data-reveal data-hero><b>No consultório</b><span>Bela Vista, São Paulo</span></div>
-        <div class="rotulo r2" data-reveal data-hero><b>Por vídeo</b><span>de qualquer cidade</span></div>
-        <div class="rotulo r3" data-reveal data-hero><b>Na sua casa</b><span>em São Paulo</span></div>
-        <i class="fio-pt pt-hero" style="left:50%; top:107%"></i>
-        <div class="hero-centro" data-reveal data-hero><b>toda semana</b>uma enfermeira acompanha entre as consultas</div>
+      <div class="hero-fio" aria-hidden="true">
+        <svg viewBox="0 0 420 520"><path class="laco" d="M440,118 C340,118 262,146 240,226 C222,292 300,318 310,258 C320,198 222,190 202,264 C182,344 196,440 196,560"/></svg>
       </div>
     </div>
   </section>
 
   <!-- PARA QUEM -->
   <section class="sec quem bg-papel" id="para-quem" data-bg="papel">
-    <i class="fio-pt g-r" style="top:70px"></i>
     <div class="wrap">
       <h2 data-split>Para quem precisa de alguém olhando o <em>quadro todo</em>.</h2>
       <div>
@@ -522,13 +473,10 @@ section{position:relative}
         </div>
       </div>
     </div>
-    <i class="fio-pt g-r" style="bottom:70px" data-loop="26"></i>
   </section>
 
   <!-- MANIFESTO -->
   <section class="manifesto bg-tinta is-ink" data-bg="tinta">
-    <i class="fio-pt g-r" style="top:25%"></i>
-    <i class="fio-pt g-r" style="bottom:25%"></i>
     <div class="wrap">
       <blockquote data-manifesto>O foco é o <em>cuidado</em>, e não a minha pessoa. Cuidar de alguém com uma doença grave é olhar a pessoa inteira, a família ao lado dela e o que acontece entre uma consulta e outra.</blockquote>
       <cite>Dra. Camila Galvão</cite>
@@ -537,8 +485,6 @@ section{position:relative}
 
   <!-- ATENDIMENTO -->
   <section class="sec atend bg-la" id="atendimento" data-bg="la">
-    <i class="fio-pt g-r" style="top:60px"></i>
-    <i class="fio-pt g-r" style="bottom:40px"></i>
     <div class="wrap">
       <div class="atend-top">
         <h2 data-split>Três formas de ser atendido, <em>um</em> só acompanhamento.</h2>
@@ -557,29 +503,26 @@ section{position:relative}
             <circle class="dia" cx="64" cy="81" r="8"/>
             <text x="150" y="156" text-anchor="middle">7 dias</text>
           </svg>
-          <span class="quando"><i></i>Toda semana</span>
           <h3>Uma enfermeira <em>acompanhando</em> entre as consultas</h3>
           <p>O monitoramento semanal mantém a médica informada sobre sintomas, medicações e rotina. Se algo muda, o plano de cuidado se ajusta sem esperar a próxima consulta.</p>
+          <span class="quando">Toda semana</span>
         </article>
         <article class="card c-cons" data-reveal>
-          <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 38V16l14-9 14 9v22"/><path d="M17 38V26h10v12"/><path d="M4 38h36"/></svg>
-          <span class="quando"><i></i>Sextas</span>
           <h3>No consultório</h3>
           <p>Rua Barata Ribeiro, 190, conj. 25, na Bela Vista. Consulta presencial, sem pressa.</p>
+          <span class="quando">Sextas</span>
         </article>
         <article class="card c-tele" data-reveal>
-          <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="9" width="34" height="22" rx="3"/><path d="M16 37h12M22 31v6"/><circle cx="22" cy="19" r="4"/></svg>
-          <span class="quando"><i></i>Segundas e quartas à tarde</span>
           <h3>Por vídeo</h3>
           <p>Teleconsulta para pacientes de qualquer cidade, com a família podendo participar de onde estiver.</p>
+          <span class="quando">Segundas e quartas, à tarde</span>
         </article>
         <article class="card c-casa" data-reveal>
           <div>
-            <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><path d="M6 20 22 7l16 13"/><path d="M10 17v20h24V17"/><path d="M22 24v8M18 28h8"/></svg>
             <h3>Na sua casa</h3>
             <p>Visita domiciliar em São Paulo para quem tem dificuldade de se deslocar. A médica conhece o ambiente, a rotina e quem cuida, e o plano sai pensado para a vida real do paciente.</p>
           </div>
-          <span class="quando"><i></i>Sextas</span>
+          <span class="quando">Sextas</span>
         </article>
       </div>
       <p class="atend-nota" data-reveal>Atendimento particular. Os horários são combinados pelo WhatsApp.</p>
@@ -594,20 +537,15 @@ section{position:relative}
         <p data-reveal>Um caminho simples, pensado para quem já está cansado de correr atrás de respostas.</p>
       </div>
       <ol class="passos">
-        <li><span class="dot"></span><i class="fio-pt"></i>
-          <span class="k">um</span><h3>Você manda uma mensagem</h3>
+        <li><span class="dot"></span>          <span class="k">um</span><h3>Você manda uma mensagem</h3>
           <p>Pelo WhatsApp, conta brevemente o caso. Juntos, definimos se o melhor é consultório, vídeo ou visita em casa.</p></li>
-        <li><span class="dot"></span><i class="fio-pt"></i>
-          <span class="k">dois</span><h3>Primeira consulta, com tempo</h3>
+        <li><span class="dot"></span>          <span class="k">dois</span><h3>Primeira consulta, com tempo</h3>
           <p>História completa, exames, medicações e, principalmente, o que mais importa para o paciente e para a família.</p></li>
-        <li><span class="dot"></span><i class="fio-pt"></i>
-          <span class="k">três</span><h3>Um plano de cuidado</h3>
+        <li><span class="dot"></span>          <span class="k">três</span><h3>Um plano de cuidado</h3>
           <p>Como controlar os sintomas, como ajustar as medicações, quais os próximos passos e o que fazer se algo mudar.</p></li>
-        <li><span class="dot"></span><i class="fio-pt"></i>
-          <span class="k">quatro</span><h3>Monitoramento semanal</h3>
+        <li><span class="dot"></span>          <span class="k">quatro</span><h3>Monitoramento semanal</h3>
           <p>A enfermeira acompanha o paciente toda semana e mantém a médica a par de cada mudança.</p></li>
-        <li><span class="dot"></span><i class="fio-pt"></i>
-          <span class="k">cinco</span><h3>Reavaliações</h3>
+        <li><span class="dot"></span>          <span class="k">cinco</span><h3>Reavaliações</h3>
           <p>O plano muda quando o paciente muda. As consultas de retorno acontecem no formato que fizer mais sentido.</p></li>
       </ol>
     </div>
@@ -637,30 +575,27 @@ section{position:relative}
         <div class="arco"></div>
         <svg class="arco-fio" viewBox="0 0 460 584" preserveAspectRatio="none" aria-hidden="true"><path d="M150,584 L4,584 L4,230 C4,105 105,4 230,4 C355,4 456,105 456,230 L456,584 L230,584"/></svg>
         <div class="foto"><img src="/img/camila-sobre-700.webp" srcset="/img/camila-sobre-700.webp 700w, /img/camila-sobre-1200.webp 1200w" sizes="(max-width: 1020px) 440px, 480px" width="700" height="1003" alt="Retrato da Dra. Camila Galvão, de óculos e suéter cinza" loading="lazy" decoding="async"></div>
-        <i class="fio-pt pt-retrato"></i>
       </div>
     </div>
   </section>
 
   <!-- ANTES DA CONSULTA -->
   <section class="sec antes bg-la" data-bg="la">
-    <i class="fio-pt g-r" style="top:60px"></i>
-    <i class="fio-pt g-r" style="bottom:60px"></i>
     <div class="wrap">
       <h2 data-split>Para a primeira consulta render, traga <em>três</em> coisas.</h2>
       <div class="antes-grid">
         <div data-reveal>
-          <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M11 4h13l7 7v25H11z"/><path d="M24 4v7h7"/><path d="M16 20h10M16 26h10"/></svg>
+          <span class="num">1</span>
           <h3>Exames anteriores</h3>
           <p>Laudos, imagens e resultados recentes. Mesmo os antigos ajudam a contar a história.</p>
         </div>
         <div data-reveal>
-          <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="15" width="26" height="12" rx="6" transform="rotate(-35 20 21)"/><path d="m15.5 26.5 9-9"/></svg>
+          <span class="num">2</span>
           <h3>Receitas em uso</h3>
           <p>As receitas das medicações de uso contínuo, com as doses que o paciente toma hoje.</p>
         </div>
         <div data-reveal>
-          <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="13" r="5"/><circle cx="27" cy="15" r="4"/><path d="M4 34c0-6 4.5-10 10-10s10 4 10 10"/><path d="M24 25c1-.6 2-.9 3-.9 4.5 0 8 3.4 8 8.9"/></svg>
+          <span class="num">3</span>
           <h3>Um familiar, se possível</h3>
           <p>Quem acompanha o dia a dia costuma ter dúvidas importantes e informações que fazem diferença.</p>
         </div>
@@ -670,8 +605,6 @@ section{position:relative}
 
   <!-- ONDE E QUANDO -->
   <section class="sec onde bg-papel" id="onde" data-bg="papel">
-    <i class="fio-pt g-r" style="top:60px"></i>
-    <i class="fio-pt g-r" style="bottom:40px"></i>
     <div class="wrap">
       <div>
         <h2 data-split>Onde e <em>quando</em>.</h2>
@@ -696,7 +629,7 @@ section{position:relative}
       <div>
         <h2 data-split>Me conte o caso e encontramos juntos o <em>cuidado</em> certo.</h2>
         <p data-reveal>Uma mensagem pelo WhatsApp basta para começar. Eu respondo e combinamos a melhor forma de atendimento para o paciente e para a família.</p>
-        <a class="btn btn-light js-wa" href="#" data-reveal data-magnet>
+        <a class="btn btn-light js-wa" href="#" data-reveal>
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           Agendar pelo WhatsApp
         </a>
@@ -840,49 +773,6 @@ document.addEventListener('DOMContentLoaded', function () {
       scrollTrigger: { trigger: s, start: 'top 95%', end: 'top 25%', scrub: true } });
   });
 
-  // ---------- O fio contínuo ----------
-  var fioSvg = document.querySelector('.fio'), fioPath = fioSvg.querySelector('path');
-  var fioLen = 0, env = [], STEP = 6;
-  function buildFio() {
-    var docH = document.documentElement.scrollHeight, W = document.documentElement.clientWidth;
-    fioSvg.setAttribute('viewBox', '0 0 ' + W + ' ' + docH);
-    fioSvg.style.height = docH + 'px';
-    var pts = Array.prototype.slice.call(document.querySelectorAll('.fio-pt')).filter(function (el) { return el.getClientRects().length; }).map(function (el) {
-      var r = el.getBoundingClientRect();
-      return { x: r.left + r.width / 2, y: r.top + window.scrollY + r.height / 2, loop: +(el.dataset.loop || 0), end: el.hasAttribute('data-end') };
-    });
-    var finalPt = document.querySelector('.final [data-end]');
-    if (finalPt) {
-      var last = pts[pts.length - 1];
-    }
-    var d = 'M' + pts[0].x + ',' + pts[0].y;
-    for (var i = 1; i < pts.length; i++) {
-      var a = pts[i - 1], p = pts[i], dy = (p.y - a.y) * 0.5;
-      d += ' C' + a.x + ',' + (a.y + dy) + ' ' + p.x + ',' + (p.y - dy) + ' ' + p.x + ',' + p.y;
-      if (p.loop && !isMobile) {
-        var r = p.loop * (isMobile ? .7 : 1);
-        d += ' a' + r + ',' + r + ' 0 1 1 0,' + (2 * r) + ' a' + r + ',' + r + ' 0 1 1 0,' + (-2 * r);
-      }
-    }
-    fioPath.setAttribute('d', d);
-    fioLen = fioPath.getTotalLength();
-    fioPath.style.strokeDasharray = fioLen;
-    env = []; var m = -Infinity;
-    for (var s = 0; s <= fioLen; s += STEP) { var y = fioPath.getPointAtLength(s).y; m = Math.max(m, y); env.push(m); }
-    drawFio();
-  }
-  function drawFio() {
-    if (!fioLen) return;
-    var target = window.scrollY + window.innerHeight * 0.62;
-    var lo = 0, hi = env.length - 1;
-    if (env[hi] <= target) lo = hi; else {
-      while (lo < hi) { var mid = (lo + hi + 1) >> 1; if (env[mid] <= target) lo = mid; else hi = mid - 1; }
-    }
-    fioPath.style.strokeDashoffset = fioLen - lo * STEP;
-  }
-  lenis.on('scroll', drawFio);
-  window.addEventListener('scroll', drawFio, { passive: true });
-
   // ---------- Revelações ----------
   function setupReveals() {
     document.querySelectorAll('[data-split]:not([data-split-now])').forEach(function (h) {
@@ -916,6 +806,8 @@ document.addEventListener('DOMContentLoaded', function () {
         scrollTrigger: { trigger: q, start: 'top 75%', end: 'bottom 45%', scrub: true } });
     }
 
+    // Linha do tempo: o fio se desenha com a rolagem
+    gsap.to('.passos', { '--p': 1, ease: 'none', scrollTrigger: { trigger: '.passos', start: 'top 62%', end: 'bottom 62%', scrub: true } });
     // Passos: acendem quando o fio passa
     document.querySelectorAll('.passos li').forEach(function (li) {
       ScrollTrigger.create({ trigger: li, start: 'top 62%', toggleClass: { targets: li, className: 'on' } });
@@ -924,12 +816,8 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     // Semana da enfermeira: os dias acendem um a um
-    var dias = document.querySelectorAll('.semana .dia');
     gsap.fromTo('.semana .anel', { strokeDasharray: 692, strokeDashoffset: 692 }, { strokeDashoffset: 0, ease: 'none',
       scrollTrigger: { trigger: '.c-enf', start: 'top 80%', end: 'center 50%', scrub: true } });
-    dias.forEach(function (d, i) {
-      ScrollTrigger.create({ trigger: '.c-enf', start: 'top+=' + (i * 40) + ' 70%', toggleClass: { targets: d, className: 'on' } });
-    });
 
     // Retrato: o fio desenha o arco e a foto surge de dentro dele
     var arcPath = document.querySelector('.arco-fio path');
@@ -948,14 +836,9 @@ document.addEventListener('DOMContentLoaded', function () {
       .to(fp, { strokeDashoffset: 0, ease: 'none' })
       .to('.fecho circle', { scale: 1, ease: 'none', duration: 0.1 });
 
-    // Odômetro dos anos
-    var obj = { v: 0 };
-    gsap.to(obj, { v: ANOS, duration: 1.2, ease: EASE, onUpdate: function () { anosEl.textContent = Math.round(obj.v); },
-      scrollTrigger: { trigger: anosEl, start: 'top 85%', once: true } });
-
     // Parallax na saída da hero
     gsap.to('.hero-txt', { yPercent: -12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-    gsap.to('.hero-mapa', { yPercent: -22, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.hero-fio', { yPercent: -18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   }
 
   // ---------- Hero ----------
@@ -963,16 +846,14 @@ document.addEventListener('DOMContentLoaded', function () {
   gsap.set(heroWords, { yPercent: 110 });
   var subPath = document.querySelector('.sub-fio path'), sl = subPath.getTotalLength();
   gsap.set(subPath, { strokeDasharray: sl, strokeDashoffset: sl });
-  var laco = document.querySelector('.hero-mapa .laco'), ll = laco.getTotalLength();
+  var laco = document.querySelector('.hero-fio .laco'), ll = laco.getTotalLength();
   gsap.set(laco, { strokeDasharray: ll, strokeDashoffset: ll });
-  gsap.set('.hero-mapa .no, .hero-mapa .no-c', { scale: 0, transformOrigin: 'center', transformBox: 'fill-box' });
 
   function playHero() {
     var t = gsap.timeline();
     t.to(heroWords, { yPercent: 0, duration: 1.2, ease: EASE, stagger: 0.06 }, 0)
      .to(subPath, { strokeDashoffset: 0, duration: 1.2, ease: EASE }, 0.5)
-     .to(laco, { strokeDashoffset: 0, duration: 2.4, ease: 'power2.inOut' }, 0.1)
-     .to('.hero-mapa .no, .hero-mapa .no-c', { scale: 1, duration: 0.9, ease: EASE, stagger: 0.25 }, 0.8)
+     .to(laco, { strokeDashoffset: 0, duration: 2, ease: 'power2.inOut' }, 0.1)
      .to('[data-hero]', { opacity: 1, y: 0, duration: 1.2, ease: EASE, stagger: 0.1 }, 0.6);
     return t;
   }
@@ -981,7 +862,6 @@ document.addEventListener('DOMContentLoaded', function () {
   var intro = document.querySelector('.intro');
   function startPage() {
     setupReveals();
-    buildFio();
     ScrollTrigger.refresh();
   }
   function runIntro() {
@@ -997,9 +877,9 @@ document.addEventListener('DOMContentLoaded', function () {
       playHero();
     }
     gsap.timeline({ onComplete: finish })
-      .to(f, { strokeDashoffset: 0, duration: 1.6, ease: 'power2.inOut' }, 0)
-      .to('.intro-nome', { opacity: 1, y: -6, duration: 0.9, ease: EASE }, 0.7)
-      .to('.intro-sub', { opacity: 1, duration: 0.6, ease: EASE }, 1.0)
+      .to(f, { strokeDashoffset: 0, duration: 1.3, ease: 'power2.inOut' }, 0)
+      .to('.intro-nome', { opacity: 1, y: -6, duration: 0.9, ease: EASE }, 0.5)
+      .to('.intro-sub', { opacity: 1, duration: 0.6, ease: EASE }, 0.8)
       .to({}, { duration: 0.3 });
   }
 
@@ -1012,28 +892,9 @@ document.addEventListener('DOMContentLoaded', function () {
     startPage();
     if (intro) runIntro(); else playHero();
   }
-  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { isMobile = window.matchMedia('(max-width: 760px)').matches; ScrollTrigger.refresh(); buildFio(); }, 200); });
-  window.addEventListener('load', function () { setTimeout(function () { ScrollTrigger.refresh(); buildFio(); }, 100); });
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { isMobile = window.matchMedia('(max-width: 760px)').matches; ScrollTrigger.refresh(); }, 200); });
+  window.addEventListener('load', function () { setTimeout(function () { ScrollTrigger.refresh(); }, 100); });
 
-  // ---------- Cursor e botões magnéticos (só desktop) ----------
-  if (isFine) {
-    html.classList.add('has-cursor');
-    var c = document.querySelector('.cursor'), cx = 0, cy = 0, tx = 0, ty = 0;
-    window.addEventListener('mousemove', function (e) { tx = e.clientX; ty = e.clientY; c.classList.add('on'); }, { passive: true });
-    document.addEventListener('mouseleave', function () { c.classList.remove('on'); });
-    gsap.ticker.add(function () { cx += (tx - cx) * 0.2; cy += (ty - cy) * 0.2; c.style.transform = 'translate(' + cx + 'px,' + cy + 'px)'; });
-    document.querySelectorAll('a, button').forEach(function (el) {
-      el.addEventListener('mouseenter', function () { c.classList.add('big'); });
-      el.addEventListener('mouseleave', function () { c.classList.remove('big'); });
-    });
-    document.querySelectorAll('[data-magnet]').forEach(function (b) {
-      b.addEventListener('mousemove', function (e) {
-        var r = b.getBoundingClientRect();
-        gsap.to(b, { x: (e.clientX - r.left - r.width / 2) * 0.28, y: (e.clientY - r.top - r.height / 2) * 0.35, duration: 0.6, ease: EASE });
-      });
-      b.addEventListener('mouseleave', function () { gsap.to(b, { x: 0, y: 0, duration: 0.9, ease: 'elastic.out(1, .4)' }); });
-    });
-  }
 });
 </script>
 </body>
