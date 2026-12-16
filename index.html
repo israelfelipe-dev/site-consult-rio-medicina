@@ -256,7 +256,13 @@ section{position:relative}
 .c-casa{grid-column:span 12; display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); padding:0; min-height:340px}
 .c-casa .casa-txt{padding:clamp(26px, 3vw, 40px); display:flex; flex-direction:column; justify-content:flex-end; max-width:44ch}
 .c-casa h3{margin-top:0}
-.foto-casa{border-radius:0; height:100%}
+.foto-casa{border-radius:0; position:relative; min-height:100%}
+.foto-casa img{position:absolute; inset:0}
+.card-foto{padding:0}
+.card-foto .foto-cena{border-radius:0; aspect-ratio:2/1; flex:none}
+.card-foto .card-txt{padding:clamp(22px, 2.6vw, 34px) clamp(26px, 3vw, 40px) clamp(26px, 3vw, 36px); margin-top:auto}
+.card-foto h3{margin-top:0}
+.c-tele .foto-cena img{object-position:70% 50%}
 .atend-nota{margin-top:1.6rem; font-size:1rem; color:var(--texto-70)}
 
 /* como funciona */
@@ -511,13 +517,23 @@ section{position:relative}
           <h3>Uma enfermeira <em>acompanhando</em> entre as consultas</h3>
           <p>Se algo muda, o plano se ajusta sem esperar a próxima consulta.</p>
         </article>
-        <article class="card c-cons" data-reveal>
-          <h3>No consultório</h3>
-          <p>Sextas, na Bela Vista.</p>
+        <article class="card c-cons card-foto" data-reveal>
+          <figure class="foto-cena" data-foto>
+            <img src="img/consultorio-600.webp" srcset="img/consultorio-600.webp 600w, img/consultorio-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 40vw" width="1200" height="675" loading="lazy" decoding="async" alt="Estetoscópio sobre um tecido claro">
+          </figure>
+          <div class="card-txt">
+            <h3>No consultório</h3>
+            <p>Sextas, na Bela Vista.</p>
+          </div>
         </article>
-        <article class="card c-tele" data-reveal>
-          <h3>Por vídeo</h3>
-          <p>Segundas e quartas à tarde, de qualquer cidade.</p>
+        <article class="card c-tele card-foto" data-reveal>
+          <figure class="foto-cena" data-foto>
+            <img src="img/video-600.webp" srcset="img/video-600.webp 600w, img/video-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 40vw" width="1200" height="674" loading="lazy" decoding="async" alt="Notebook aberto sobre uma mesa de madeira, perto da janela">
+          </figure>
+          <div class="card-txt">
+            <h3>Por vídeo</h3>
+            <p>Segundas e quartas à tarde, de qualquer cidade.</p>
+          </div>
         </article>
         <article class="card c-casa" data-reveal>
           <div class="casa-txt">

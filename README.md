@@ -26,6 +26,8 @@ Quando a cliente enviar CRM-SP e RQE, acrescente ao lado de "Médica neurologist
 O nome "Elo" é provisório; ele aparece no cabeçalho, no menu, na abertura, no rodapé e no `og-image.jpg`.
 
 ## Imagens de banco
-Duas fotos da Unsplash (licença Unsplash, uso comercial livre, sem atribuição obrigatória), tratadas nas cores do site:
+Fotos da Unsplash (licença Unsplash, uso comercial livre, sem atribuição obrigatória), tratadas nas cores do site:
 - `img/maos-*.webp`: unsplash.com, photo-1773234005378-ceebf3c877b9
 - `img/casa-*.webp`: unsplash.com, photo-1598414381594-18d86505f5d5
+- `img/consultorio-*.webp`: unsplash.com, photo-1505751172876-fa1923c5c528
+- `img/video-*.webp`: unsplash.com, photo-1622128133982-0a51da04f8d2
