@@ -47,7 +47,10 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["MedicalBusiness", "MedicalClinic"],
+      "@type": [
+        "MedicalBusiness",
+        "MedicalClinic"
+      ],
       "@id": "https://site-consult-rio-medicina.vercel.app/#servico",
       "name": "Cuidado integral",
       "alternateName": "Cuidado integral, neurologia e cuidados paliativos",
@@ -59,7 +62,10 @@
       "priceRange": "Particular",
       "paymentAccepted": "Particular",
       "currenciesAccepted": "BRL",
-      "medicalSpecialty": ["Neurologic", "PalliativeCare"],
+      "medicalSpecialty": [
+        "Neurologic",
+        "PalliativeCare"
+      ],
       "isAcceptingNewPatients": true,
       "address": {
         "@type": "PostalAddress",
@@ -70,19 +76,56 @@
       },
       "hasMap": "https://www.google.com/maps/search/?api=1&query=Rua+Barata+Ribeiro%2C+190%2C+Bela+Vista%2C+S%C3%A3o+Paulo+-+SP",
       "areaServed": [
-        { "@type": "City", "name": "São Paulo" },
-        { "@type": "Country", "name": "Brasil" }
+        {
+          "@type": "City",
+          "name": "São Paulo"
+        },
+        {
+          "@type": "Country",
+          "name": "Brasil"
+        }
       ],
       "availableService": [
-        { "@type": "MedicalTherapy", "name": "Consulta de neurologia no consultório", "description": "Às sextas-feiras, na Bela Vista, São Paulo." },
-        { "@type": "MedicalTherapy", "name": "Teleconsulta", "description": "Segundas e quartas-feiras à tarde, para pacientes de qualquer cidade." },
-        { "@type": "MedicalTherapy", "name": "Visita domiciliar", "description": "Às sextas-feiras, em São Paulo, para quem tem dificuldade de sair de casa." },
-        { "@type": "MedicalTherapy", "name": "Cuidados paliativos", "description": "Alívio de sintomas e organização da vida com a doença, em qualquer fase." },
-        { "@type": "MedicalTherapy", "name": "Acompanhamento semanal de enfermagem", "description": "Uma enfermeira acompanha o paciente entre as consultas." }
+        {
+          "@type": "MedicalTherapy",
+          "name": "Consulta de neurologia no consultório",
+          "description": "Às sextas-feiras, na Bela Vista, São Paulo."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Teleconsulta",
+          "description": "Segundas e quartas-feiras à tarde, para pacientes de qualquer cidade."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Visita domiciliar",
+          "description": "Às sextas-feiras, em São Paulo, para quem tem dificuldade de sair de casa."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Cuidados paliativos",
+          "description": "Alívio de sintomas e organização da vida com a doença, em qualquer fase."
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Acompanhamento semanal de enfermagem",
+          "description": "Uma enfermeira acompanha o paciente entre as consultas."
+        }
       ],
       "openingHoursSpecification": [
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Wednesday"], "description": "Teleconsulta à tarde" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Friday", "description": "Consultório e visita domiciliar" }
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Monday",
+            "https://schema.org/Wednesday"
+          ],
+          "description": "Teleconsulta à tarde"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "https://schema.org/Friday",
+          "description": "Consultório e visita domiciliar"
+        }
       ],
       "contactPoint": {
         "@type": "ContactPoint",
@@ -91,17 +134,31 @@
         "url": "https://wa.me/5511975666362",
         "availableLanguage": "Portuguese"
       },
-      "employee": { "@id": "https://site-consult-rio-medicina.vercel.app/#medica" }
+      "employee": {
+        "@id": "https://site-consult-rio-medicina.vercel.app/#medica"
+      }
     },
     {
       "@type": "Physician",
       "@id": "https://site-consult-rio-medicina.vercel.app/#medica",
       "name": "Dra. Camila Galvão",
       "jobTitle": "Médica neurologista, responsável técnica",
-      "medicalSpecialty": ["Neurologic", "PalliativeCare"],
-      "knowsAbout": ["Neurologia", "Neurologia vascular", "Cuidados paliativos", "Doenças neurológicas crônicas", "Genética", "Pesquisa clínica"],
+      "medicalSpecialty": [
+        "Neurologic",
+        "PalliativeCare"
+      ],
+      "knowsAbout": [
+        "Neurologia",
+        "Neurologia vascular",
+        "Cuidados paliativos",
+        "Doenças neurológicas crônicas",
+        "Genética",
+        "Pesquisa clínica"
+      ],
       "image": "https://site-consult-rio-medicina.vercel.app/img/camila-sobre-700.webp",
-      "worksFor": { "@id": "https://site-consult-rio-medicina.vercel.app/#servico" }
+      "worksFor": {
+        "@id": "https://site-consult-rio-medicina.vercel.app/#servico"
+      }
     },
     {
       "@type": "WebSite",
@@ -109,7 +166,63 @@
       "url": "https://site-consult-rio-medicina.vercel.app/",
       "name": "Cuidado integral",
       "inLanguage": "pt-BR",
-      "publisher": { "@id": "https://site-consult-rio-medicina.vercel.app/#servico" }
+      "publisher": {
+        "@id": "https://site-consult-rio-medicina.vercel.app/#servico"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://site-consult-rio-medicina.vercel.app/#perguntas",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Cuidado paliativo é só para o fim da vida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Cuidado paliativo é aliviar sintomas e organizar a vida com a doença, em qualquer fase, junto com o tratamento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Atende convênio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O atendimento é particular."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A teleconsulta vale para quem mora em outra cidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A consulta por vídeo acontece às segundas e quartas à tarde e atende pacientes de qualquer cidade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona a visita domiciliar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Às sextas, em São Paulo, para quem tem dificuldade de sair de casa. Antes, o endereço e o quadro são combinados pelo WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que a enfermeira faz entre as consultas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Acompanha o paciente toda semana. Se algo muda, o plano de cuidado se ajusta sem esperar a próxima consulta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como agendar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mande uma mensagem pelo WhatsApp (11) 97566-6362. O horário é combinado por lá."
+          }
+        }
+      ]
     }
   ]
 }
@@ -395,6 +508,22 @@ section{position:relative}
   display:grid; place-items:center; box-shadow:0 10px 30px -10px rgba(27,40,38,.55); transition:transform var(--d1) var(--ease), background-color var(--d1)}
 .wa:hover{transform:scale(1.06); background:var(--tinta)}
 .wa svg{width:28px; height:28px}
+
+
+/* perguntas */
+.faq .wrap{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(32px, 6vw, 110px)}
+.faq h2{position:sticky; top:120px; align-self:start; max-width:12ch}
+.faq-item{border-top:1px solid var(--linha)}
+.faq-item:last-child{border-bottom:1px solid var(--linha)}
+.faq-item summary{list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:1.5rem; padding:1.5rem 0}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item h3{margin:0; font-size:clamp(1.2rem, 1.7vw, 1.45rem)}
+.faq-ic{position:relative; flex:none; width:34px; height:34px; border:1px solid var(--linha); border-radius:50%; transition:transform var(--d1) var(--ease), background-color var(--d1) var(--ease)}
+.faq-ic::before, .faq-ic::after{content:""; position:absolute; left:50%; top:50%; width:12px; height:1.5px; background:var(--tartaruga); transform:translate(-50%,-50%)}
+.faq-ic::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq-item[open] .faq-ic{transform:rotate(45deg); background:var(--papel)}
+.faq-item p{margin:0 0 1.6rem; max-width:52ch; color:var(--texto-70)}
+@media (max-width: 1020px){ .faq .wrap{grid-template-columns:1fr} .faq h2{position:static} }
 
 /* responsivo */
 @media (max-width: 1020px){
@@ -695,6 +824,39 @@ section{position:relative}
           <tr><th scope="row">Sexta</th><td>Consultório e visitas domiciliares</td></tr>
         </table>
         <p class="onde-nota">Atendimento particular. O horário exato é combinado pelo WhatsApp (11) 97566-6362.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS -->
+  <section class="sec faq bg-la" id="perguntas" data-bg="la">
+    <div class="wrap">
+      <h2 data-split>O que as famílias costumam <em>perguntar</em>.</h2>
+      <div class="faq-lista">
+          <details class="faq-item" data-reveal>
+            <summary><h3>Cuidado paliativo é só para o fim da vida?</h3><span class="faq-ic" aria-hidden="true"></span></summary>
+            <p>Não. Cuidado paliativo é aliviar sintomas e organizar a vida com a doença, em qualquer fase, junto com o tratamento.</p>
+          </details>
+          <details class="faq-item" data-reveal>
+            <summary><h3>Atende convênio?</h3><span class="faq-ic" aria-hidden="true"></span></summary>
+            <p>Não. O atendimento é particular.</p>
+          </details>
+          <details class="faq-item" data-reveal>
+            <summary><h3>A teleconsulta vale para quem mora em outra cidade?</h3><span class="faq-ic" aria-hidden="true"></span></summary>
+            <p>Sim. A consulta por vídeo acontece às segundas e quartas à tarde e atende pacientes de qualquer cidade.</p>
+          </details>
+          <details class="faq-item" data-reveal>
+            <summary><h3>Como funciona a visita domiciliar?</h3><span class="faq-ic" aria-hidden="true"></span></summary>
+            <p>Às sextas, em São Paulo, para quem tem dificuldade de sair de casa. Antes, o endereço e o quadro são combinados pelo WhatsApp.</p>
+          </details>
+          <details class="faq-item" data-reveal>
+            <summary><h3>O que a enfermeira faz entre as consultas?</h3><span class="faq-ic" aria-hidden="true"></span></summary>
+            <p>Acompanha o paciente toda semana. Se algo muda, o plano de cuidado se ajusta sem esperar a próxima consulta.</p>
+          </details>
+          <details class="faq-item" data-reveal>
+            <summary><h3>Como agendar?</h3><span class="faq-ic" aria-hidden="true"></span></summary>
+            <p>Mande uma mensagem pelo WhatsApp (11) 97566-6362. O horário é combinado por lá.</p>
+          </details>
       </div>
     </div>
   </section>
