@@ -23,7 +23,7 @@ Os arquivos ficam em `/img` (`camila-sobre-700.webp` e `camila-sobre-1200.webp`)
 ## Pendências [CONFIRMAR]
 
 Quando a cliente enviar CRM-SP e RQE, acrescente ao lado de "Médica neurologista" na seção Sobre e no rodapé.
-Ainda não há nome de marca; o topo usa "Cuidado integral · Dra. Camila Galvão", que aparece no cabeçalho, no menu, na abertura, no rodapé e no `og-image.jpg`.
+O site é do serviço, não da médica: a marca é "Cuidado integral" e a Dra. Camila aparece na seção Sobre e como responsável técnica no rodapé. O nome aparece no cabeçalho, no menu, na abertura, no rodapé e no `og-image.jpg`.
 
 ## Imagens de banco
 Fotos da Unsplash (licença Unsplash, uso comercial livre, sem atribuição obrigatória), tratadas nas cores do site:
@@ -31,3 +31,4 @@ Fotos da Unsplash (licença Unsplash, uso comercial livre, sem atribuição obri
 - `img/casa-*.webp`: unsplash.com, photo-1598414381594-18d86505f5d5
 - `img/consultorio-*.webp`: unsplash.com, photo-1505751172876-fa1923c5c528
 - `img/video-*.webp`: unsplash.com, photo-1622128133982-0a51da04f8d2
+- `img/hero-cuidado-*.webp`: unsplash.com, photo-1706806593440-53c9dab6d39f

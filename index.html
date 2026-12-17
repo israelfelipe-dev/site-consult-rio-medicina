@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dra. Camila Galvão | Neurologia e cuidados paliativos em São Paulo</title>
+<title>Cuidado integral | Neurologia e cuidados paliativos em São Paulo</title>
 <meta name="description" content="Cuidado médico integral para pessoas com doenças neurológicas e oncológicas complexas. Consultório na Bela Vista, teleconsulta e visita domiciliar em São Paulo, com acompanhamento semanal de enfermagem.">
 <link rel="canonical" href="https://site-consult-rio-medicina.vercel.app/">
 <meta name="theme-color" content="#FBF9F5">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dra. Camila Galvão | Neurologia e cuidados paliativos em São Paulo">
+<meta property="og:title" content="Cuidado integral | Neurologia e cuidados paliativos em São Paulo">
 <meta property="og:description" content="Cuidado integral no consultório, por vídeo ou na sua casa, com uma enfermeira acompanhando toda semana.">
 <meta property="og:url" content="https://site-consult-rio-medicina.vercel.app/">
 <meta property="og:image" content="https://site-consult-rio-medicina.vercel.app/og-image.jpg">
@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dra. Camila Galvão | Neurologia e cuidados paliativos em São Paulo">
+<meta name="twitter:title" content="Cuidado integral | Neurologia e cuidados paliativos em São Paulo">
 <meta name="twitter:description" content="Cuidado integral no consultório, por vídeo ou na sua casa, com uma enfermeira acompanhando toda semana.">
 <meta name="twitter:image" content="https://site-consult-rio-medicina.vercel.app/og-image.jpg">
 
@@ -42,8 +42,9 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Physician",
-  "name": "Dra. Camila Galvão",
+  "@type": "MedicalBusiness",
+  "name": "Cuidado integral",
+  "employee": { "@type": "Physician", "name": "Dra. Camila Galvão", "medicalSpecialty": "Neurologic" },
   "description": "Neurologia e cuidados paliativos para pessoas com doenças neurológicas e oncológicas complexas. Consultório, teleconsulta e visita domiciliar.",
   "medicalSpecialty": ["Neurologic", "PalliativeCare"],
   "url": "https://site-consult-rio-medicina.vercel.app/",
@@ -204,7 +205,12 @@ section{position:relative}
 .hero h1 .sub-fio path{fill:none; stroke:var(--tartaruga); stroke-width:2; stroke-linecap:round}
 .hero-lead{max-width:34ch; margin:2rem 0 2.4rem; font-size:clamp(1.125rem, 1.4vw, 1.3rem); color:var(--texto-70)}
 .hero-ctas{display:flex; flex-wrap:wrap; gap:12px}
-.hero-fio{position:relative; width:100%; max-width:420px; aspect-ratio:420/520; justify-self:end}
+.hero{position:relative; overflow:hidden}
+.hero-foto{position:absolute; top:0; bottom:0; right:0; left:36%; z-index:0}
+.hero-foto img{width:100%; height:100%; object-fit:cover; object-position:60% 40%; display:block}
+.hero-foto::after{content:""; position:absolute; inset:0; background:linear-gradient(90deg, var(--papel) 0%, rgba(252,250,246,.85) 14%, rgba(252,250,246,.35) 30%, rgba(252,250,246,0) 46%)}
+.hero .wrap{position:relative; z-index:1}
+.hero-fio{position:absolute !important; visibility:hidden; width:10px; height:10px; overflow:hidden}
 .hero-fio svg{position:absolute; inset:0; width:100%; height:100%; overflow:visible}
 .hero-fio .laco{fill:none; stroke:var(--tartaruga); stroke-width:1.4; stroke-linecap:round}
 
@@ -357,6 +363,10 @@ section{position:relative}
   .c-cons, .c-tele{grid-column:span 6}
   .retrato{max-width:420px; margin:8% auto 0; justify-self:center; order:-1}
   .hero{min-height:auto; padding:110px 0 72px}
+  .hero{flex-direction:column; align-items:stretch; padding-top:76px}
+  .hero-foto{position:relative; inset:auto; aspect-ratio:4/3; margin-bottom:28px}
+  .hero-foto img{object-position:62% 50%}
+  .hero-foto::after{background:linear-gradient(180deg, rgba(252,250,246,0) 60%, var(--papel) 100%)}
   .hero .wrap{grid-template-columns:1fr}
   .hero-fio{order:-1; max-width:150px; justify-self:start; margin:0 0 -8px -10px}
   .hero h1{max-width:14ch}
@@ -370,7 +380,7 @@ section{position:relative}
   .marca span{font-size:.74rem}
   .marca .sep{display:none}
   .top .wrap{height:66px}
-  .hero{padding:96px 0 64px; min-height:auto}
+  .hero{padding:66px 0 64px; min-height:auto}
   .hero .wrap{grid-template-columns:1fr}
   .hero-fio{max-width:120px}
   .fecho{max-width:200px; justify-self:end; margin-top:1rem}
@@ -404,14 +414,14 @@ section{position:relative}
   <svg viewBox="0 0 760 300">
     <path class="intro-fio" d="M-60,170 C80,170 160,170 250,170 C330,170 360,150 380,110 C398,72 450,62 470,100 C492,142 440,190 390,180 C330,168 340,96 400,90 C470,84 520,170 600,170 C680,170 760,170 820,170"/>
     <text class="intro-nome" x="380" y="270" text-anchor="middle">Cuidado integral</text>
-    <text class="intro-sub" x="380" y="298" text-anchor="middle">Dra. Camila Galvão</text>
+    <text class="intro-sub" x="380" y="298" text-anchor="middle">neurologia e cuidados paliativos</text>
   </svg>
 </div>
 
 <header class="top">
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Cuidado integral, Dra. Camila Galvão. Ir para o início">
-      <b>Cuidado integral</b><span><i class="sep">·</i> Dra. Camila Galvão</span>
+    <a class="marca" href="#inicio" aria-label="Cuidado integral. Ir para o início">
+      <b>Cuidado integral</b>
     </a>
     <nav class="nav" aria-label="Principal">
       <a href="#para-quem">Para quem</a>
@@ -439,6 +449,9 @@ section{position:relative}
 
   <!-- HERO -->
   <section class="hero bg-papel" id="inicio" data-bg="papel">
+    <div class="hero-foto" aria-hidden="true">
+      <img src="img/hero-cuidado-1000.webp" srcset="img/hero-cuidado-1000.webp 1000w, img/hero-cuidado-1800.webp 1800w" sizes="100vw" width="1800" height="1200" fetchpriority="high" decoding="async" alt="">
+    </div>
     <div class="wrap">
       <div class="hero-txt">
         <h1 data-split data-split-now>Cuidado médico <span class="sub-fio"><em>inteiro</em><svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M2,20 C40,8 90,26 130,16 C160,9 185,12 198,18"/></svg></span> para quem convive com uma doença complexa.</h1>
@@ -497,7 +510,6 @@ section{position:relative}
   <section class="manifesto bg-ardosia is-ink" data-bg="ardosia">
     <div class="wrap">
       <blockquote data-manifesto>Cuidar de alguém com uma doença complexa é olhar a <em>pessoa inteira</em>, a família ao lado dela e o que acontece entre uma consulta e outra.</blockquote>
-      <cite>Dra. Camila Galvão</cite>
     </div>
   </section>
 
@@ -648,7 +660,7 @@ section{position:relative}
   <section class="final bg-ardosia is-ink" data-bg="ardosia">
     <div class="wrap">
       <div>
-        <h2 data-split>Me conte o caso e encontramos juntos o <em>cuidado</em> certo.</h2>
+        <h2 data-split>Conte o caso e encontramos juntos o <em>cuidado</em> certo.</h2>
         <p data-reveal>Uma mensagem pelo WhatsApp basta para começar.</p>
         <a class="btn btn-light js-wa" href="#" data-reveal>
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -664,8 +676,8 @@ section{position:relative}
   <div class="wrap">
     <div>
       <b>Cuidado integral</b>
-      <p>Dra. Camila Galvão</p>
-      <p>Médica neurologista</p>
+      <p>Neurologia e cuidados paliativos</p>
+      <p>Responsável técnica: Dra. Camila Galvão, médica neurologista</p>
     </div>
     <div>
       <p>Rua Barata Ribeiro, 190, conj. 25</p>
@@ -688,7 +700,7 @@ section{position:relative}
 <script src="/vendor/lenis.min.js" defer></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  var WA = 'https://wa.me/5511975666362?text=' + encodeURIComponent('Olá, Dra. Camila. Gostaria de agendar um atendimento.');
+  var WA = 'https://wa.me/5511975666362?text=' + encodeURIComponent('Olá! Gostaria de agendar um atendimento.');
   document.querySelectorAll('.js-wa').forEach(function (a) { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
 
   var html = document.documentElement;
