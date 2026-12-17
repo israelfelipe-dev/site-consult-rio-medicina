@@ -1,0 +1,35 @@
+# Cuidado integral
+
+> Serviço médico de neurologia e cuidados paliativos em São Paulo para pessoas com doenças neurológicas e oncológicas complexas e para a família que cuida. Atendimento no consultório, por teleconsulta e em casa, com acompanhamento semanal de enfermagem entre as consultas. Responsável técnica: Dra. Camila Galvão, médica neurologista.
+
+## Para quem é
+- Pessoas com doenças neurológicas crônicas e graves
+- Pessoas com doenças oncológicas
+- Pessoas com necessidades especiais de saúde
+- Familiares e cuidadores de quem vive com uma doença complexa
+
+## Formas de atendimento
+- Consultório: sextas-feiras, na Rua Barata Ribeiro, 190, conj. 25, Bela Vista, São Paulo, SP
+- Teleconsulta (por vídeo): segundas e quartas-feiras à tarde, para pacientes de qualquer cidade
+- Visita domiciliar: sextas-feiras, em São Paulo, para quem tem dificuldade de sair de casa
+- Acompanhamento semanal por enfermeira entre as consultas: se algo muda, o plano de cuidado se ajusta sem esperar a próxima consulta
+
+## Como funciona
+1. A pessoa ou a família manda uma mensagem pelo WhatsApp e escolhe o formato.
+2. Primeira consulta, com tempo: história, exames e o que mais importa para a família.
+3. Plano de cuidado: sintomas, medicações e o que fazer se algo mudar.
+4. Acompanhamento semanal pela enfermeira.
+
+## Cuidados paliativos
+Cuidado paliativo não é desistir. É aliviar sintomas e organizar a vida com a doença, em qualquer fase, não só no fim da vida.
+
+## Quem atende
+Dra. Camila Galvão, médica desde 2007. Neurologia com formação em neurovascular, especialização em cuidados paliativos, mestrado em genética, pós-graduação em pesquisa clínica e MBA em gestão de saúde.
+
+## Informações práticas
+- Atendimento particular (não atende convênio)
+- Agendamento pelo WhatsApp: (11) 97566-6362, https://wa.me/5511975666362
+- Para a primeira consulta, levar exames anteriores, receitas das medicações em uso e, se possível, um familiar
+
+## Links
+- Site: https://site-consult-rio-medicina.vercel.app/

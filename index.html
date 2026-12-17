@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cuidado integral | Neurologia e cuidados paliativos em São Paulo</title>
 <meta name="description" content="Cuidado médico integral para pessoas com doenças neurológicas e oncológicas complexas. Consultório na Bela Vista, teleconsulta e visita domiciliar em São Paulo, com acompanhamento semanal de enfermagem.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="São Paulo">
 <link rel="canonical" href="https://site-consult-rio-medicina.vercel.app/">
 <meta name="theme-color" content="#FBF9F5">
 
@@ -42,32 +45,72 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
-  "name": "Cuidado integral",
-  "employee": { "@type": "Physician", "name": "Dra. Camila Galvão", "medicalSpecialty": "Neurologic" },
-  "description": "Neurologia e cuidados paliativos para pessoas com doenças neurológicas e oncológicas complexas. Consultório, teleconsulta e visita domiciliar.",
-  "medicalSpecialty": ["Neurologic", "PalliativeCare"],
-  "url": "https://site-consult-rio-medicina.vercel.app/",
-  "image": "https://site-consult-rio-medicina.vercel.app/og-image.jpg",
-  "telephone": "+55-11-97566-6362",
-  "priceRange": "Particular",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Rua Barata Ribeiro, 190, conj. 25",
-    "addressLocality": "São Paulo",
-    "addressRegion": "SP",
-    "addressCountry": "BR",
-    "postalCode": ""
-  },
-  "areaServed": { "@type": "City", "name": "São Paulo" },
-  "availableService": [
-    { "@type": "MedicalProcedure", "name": "Consulta presencial no consultório" },
-    { "@type": "MedicalProcedure", "name": "Teleconsulta" },
-    { "@type": "MedicalProcedure", "name": "Visita domiciliar" }
-  ],
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday"], "description": "Teleconsulta à tarde" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "description": "Consultório e visita domiciliar" }
+  "@graph": [
+    {
+      "@type": ["MedicalBusiness", "MedicalClinic"],
+      "@id": "https://site-consult-rio-medicina.vercel.app/#servico",
+      "name": "Cuidado integral",
+      "alternateName": "Cuidado integral, neurologia e cuidados paliativos",
+      "description": "Neurologia e cuidados paliativos para pessoas com doenças neurológicas e oncológicas complexas e para a família que cuida. Consultório na Bela Vista, teleconsulta para qualquer cidade e visita domiciliar em São Paulo, com acompanhamento semanal de enfermagem.",
+      "url": "https://site-consult-rio-medicina.vercel.app/",
+      "image": "https://site-consult-rio-medicina.vercel.app/og-image.jpg",
+      "logo": "https://site-consult-rio-medicina.vercel.app/apple-touch-icon.png",
+      "telephone": "+55-11-97566-6362",
+      "priceRange": "Particular",
+      "paymentAccepted": "Particular",
+      "currenciesAccepted": "BRL",
+      "medicalSpecialty": ["Neurologic", "PalliativeCare"],
+      "isAcceptingNewPatients": true,
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Barata Ribeiro, 190, conj. 25, Bela Vista",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Rua+Barata+Ribeiro%2C+190%2C+Bela+Vista%2C+S%C3%A3o+Paulo+-+SP",
+      "areaServed": [
+        { "@type": "City", "name": "São Paulo" },
+        { "@type": "Country", "name": "Brasil" }
+      ],
+      "availableService": [
+        { "@type": "MedicalTherapy", "name": "Consulta de neurologia no consultório", "description": "Às sextas-feiras, na Bela Vista, São Paulo." },
+        { "@type": "MedicalTherapy", "name": "Teleconsulta", "description": "Segundas e quartas-feiras à tarde, para pacientes de qualquer cidade." },
+        { "@type": "MedicalTherapy", "name": "Visita domiciliar", "description": "Às sextas-feiras, em São Paulo, para quem tem dificuldade de sair de casa." },
+        { "@type": "MedicalTherapy", "name": "Cuidados paliativos", "description": "Alívio de sintomas e organização da vida com a doença, em qualquer fase." },
+        { "@type": "MedicalTherapy", "name": "Acompanhamento semanal de enfermagem", "description": "Uma enfermeira acompanha o paciente entre as consultas." }
+      ],
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Wednesday"], "description": "Teleconsulta à tarde" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "https://schema.org/Friday", "description": "Consultório e visita domiciliar" }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Agendamento",
+        "telephone": "+55-11-97566-6362",
+        "url": "https://wa.me/5511975666362",
+        "availableLanguage": "Portuguese"
+      },
+      "employee": { "@id": "https://site-consult-rio-medicina.vercel.app/#medica" }
+    },
+    {
+      "@type": "Physician",
+      "@id": "https://site-consult-rio-medicina.vercel.app/#medica",
+      "name": "Dra. Camila Galvão",
+      "jobTitle": "Médica neurologista, responsável técnica",
+      "medicalSpecialty": ["Neurologic", "PalliativeCare"],
+      "knowsAbout": ["Neurologia", "Neurologia vascular", "Cuidados paliativos", "Doenças neurológicas crônicas", "Genética", "Pesquisa clínica"],
+      "image": "https://site-consult-rio-medicina.vercel.app/img/camila-sobre-700.webp",
+      "worksFor": { "@id": "https://site-consult-rio-medicina.vercel.app/#servico" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://site-consult-rio-medicina.vercel.app/#site",
+      "url": "https://site-consult-rio-medicina.vercel.app/",
+      "name": "Cuidado integral",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://site-consult-rio-medicina.vercel.app/#servico" }
+    }
   ]
 }
 </script>
