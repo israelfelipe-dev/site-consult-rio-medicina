@@ -32,4 +32,4 @@ Dra. Camila Galvão, médica desde 2007. Neurologia com formação em neurovascu
 - Para a primeira consulta, levar exames anteriores, receitas das medicações em uso e, se possível, um familiar
 
 ## Links
-- Site: https://site-consult-rio-medicina.vercel.app/
+- Site: https://cuidadointegralmed.com.br/
